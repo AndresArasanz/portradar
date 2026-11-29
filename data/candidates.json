@@ -752,6 +752,22 @@
       "stars": 0,
       "url": "https://github.com/LilBigJP/SixFret"
     },
+    "lorentz114514/kidorecomp": {
+      "description": "A samlple recomp for PS4 game KIDO:RIDE ON TIME,powered by google antigravity",
+      "found_at": "2026-11-29",
+      "pushed_at": "2026-11-29T04:32:33Z",
+      "repo": "Lorentz114514/KidoRecomp",
+      "stars": 0,
+      "url": "https://github.com/Lorentz114514/KidoRecomp"
+    },
+    "lupus-aries/ps4recomp-web": {
+      "description": "PS4Recomp with a C/wasm64 (Emscripten) backend for the browser",
+      "found_at": "2026-11-29",
+      "pushed_at": "2026-11-29T03:20:27Z",
+      "repo": "lupus-aries/ps4recomp-web",
+      "stars": 0,
+      "url": "https://github.com/lupus-aries/ps4recomp-web"
+    },
     "lxnis/order1886-pc": {
       "description": "Experimental native Windows port of The Order: 1886 (PS4, CUSA00035 v01.02). Own game dump required, no game files included. GPL-2.0-or-later.",
       "found_at": "2026-10-18",
@@ -1079,6 +1095,14 @@
       "repo": "rhobiusvoid/NoisyFairy-GBOCF-PS4RT-Windows",
       "stars": 1,
       "url": "https://github.com/rhobiusvoid/NoisyFairy-GBOCF-PS4RT-Windows"
+    },
+    "robenaliberian183/iss_pc": {
+      "description": "Play inFAMOUS Second Son natively on PC with this open-source port—download releases, setup guides, and updates.",
+      "found_at": "2026-11-29",
+      "pushed_at": "2026-11-28T17:44:47Z",
+      "repo": "robenaliberian183/iss_pc",
+      "stars": 0,
+      "url": "https://github.com/robenaliberian183/iss_pc"
     },
     "robertoqimin/battride-war-sousei-port": {
       "description": "Native PC port of Kamen Rider: Battride War Genesis (PS4) - fork of bbport. No game files included.",
