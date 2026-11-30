@@ -11,7 +11,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1415622546,
-      "stars": 2107,
+      "stars": 2116,
       "status_changed_at": "2026-10-21",
       "status_text": "the game can be finished from start to end (v0.60.3: played through the last colossus, the ending and the credits, with high quality textures, PS4 Pro mode and 60 FPS on)."
     },
@@ -26,7 +26,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416121528,
-      "stars": 310,
+      "stars": 311,
       "status_changed_at": null,
       "status_text": null
     },
@@ -41,7 +41,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1399236672,
-      "stars": 4235,
+      "stars": 4240,
       "status_changed_at": "2026-10-29",
       "status_text": "experimental, playable. The game boots, loads saves and plays (the Hunter's Dream and several areas of Yharnam were played with it) with sound, gamepad and saving. A full play-through has not been verified. Tested thoroughly: AMD Radeon RX 7800 XT (Linux with Mesa/RADV, and…"
     },
@@ -56,7 +56,7 @@
       "renamed_to": "FelipePrado0/SpartanPort",
       "replaced": false,
       "repo_id": 1409580064,
-      "stars": 5075,
+      "stars": 5086,
       "status_changed_at": null,
       "status_text": null
     },
@@ -71,7 +71,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1415782260,
-      "stars": 775,
+      "stars": 776,
       "status_changed_at": null,
       "status_text": "playable. Menus, Adventure and Arcade, races, sound, cutscenes, Xbox/SDL controllers and keyboard, saving, the community patches (60 FPS, no motion blur), restart from the in-game menu, and the game's DLC from your own packages (optional). Internal resolution from 480p to…"
     },
@@ -101,7 +101,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416842013,
-      "stars": 297,
+      "stars": 299,
       "status_changed_at": null,
       "status_text": null
     },
@@ -116,7 +116,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1417228030,
-      "stars": 197,
+      "stars": 198,
       "status_changed_at": null,
       "status_text": "Boot, abertura com créditos e legendas: ✅ Funciona · Título, menu e gameplay: ✅ 30 FPS, 1080p nativo · Áudio: ✅ Com o libSceNgs2.sprx do firmware do seu console + Audio3d reimplementado · Idioma: ✅ Escolhido no launcher (legendas e menus em português testados) · Controle: ✅…"
     },
@@ -131,7 +131,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1418054191,
-      "stars": 1286,
+      "stars": 1297,
       "status_changed_at": "2026-10-21",
       "status_text": "Boot, title, intro and gameplay: ✅ Works; tested up to \"Go to Longhouse\", with climbing, running, powers and cutscenes · Motion sensor (graffiti, motion prompts): ✅ Real gyro, or simulated on any controller and the keyboard · Drain smoke, drones and GPU particles: ✅ With…"
     },
@@ -146,7 +146,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416366647,
-      "stars": 614,
+      "stars": 615,
       "status_changed_at": null,
       "status_text": "Boot, menu, intro e gameplay: ✅ Funciona; sessões de 10+ minutos sem falhas · Imagem: ✅ Nativa, 1080p, sem tremores; SMAA, RCAS/CAS e ajustes de cor opcionais · Áudio: ✅ Com o libSceNgs2.sprx do firmware do seu console · Controle: ✅ DualSense, DualShock 4, Xbox e 8BitDo via…"
     },
@@ -161,7 +161,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1408557215,
-      "stars": 2579,
+      "stars": 2582,
       "status_changed_at": null,
       "status_text": null
     },
@@ -185,13 +185,13 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-11-26T14:28:19Z",
-      "release_date": "2026-11-25",
-      "release_tag": "v1.5.1",
+      "pushed_at": "2026-11-30T14:24:26Z",
+      "release_date": "2026-11-30",
+      "release_tag": "v1.6.0",
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1418803345,
-      "stars": 601,
+      "stars": 603,
       "status_changed_at": null,
       "status_text": null
     },
@@ -206,7 +206,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1407727187,
-      "stars": 5752,
+      "stars": 5778,
       "status_changed_at": null,
       "status_text": null
     },
@@ -221,10 +221,10 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1419982962,
-      "stars": 2395,
+      "stars": 2397,
       "status_changed_at": null,
       "status_text": null
     }
   },
-  "updated_at": "2026-11-29T14:13:00Z"
+  "updated_at": "2026-11-30T16:52:33Z"
 }
