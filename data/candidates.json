@@ -656,6 +656,14 @@
       "stars": 0,
       "url": "https://github.com/iuliiagailova-cmyk/RnCPort"
     },
+    "joaopradott-spec/tpslauncher": {
+      "description": "Port do TLauncher (Minecraft Java Launcher) para PS4 desbloqueado (Homebrew PKG / Orbis).",
+      "found_at": "2026-12-01",
+      "pushed_at": "2026-12-01T16:18:00Z",
+      "repo": "joaopradott-spec/TPSLauncher",
+      "stars": 1,
+      "url": "https://github.com/joaopradott-spec/TPSLauncher"
+    },
     "johnnygentoo/gvport": {
       "description": "Native Linux port of GUNDAM VERSUS (PS4), built on the Bloodborne port. Bring your own legal dump; no game files here.",
       "found_at": "2026-10-23",
@@ -896,6 +904,14 @@
       "stars": 0,
       "url": "https://github.com/NichlasEk/Descent-PS4"
     },
+    "nichlasek/messiah-ps4": {
+      "description": "Research toward a native PS4 port of Shiny Messiah (2000); asset inventory and technical investigation, not playable yet.",
+      "found_at": "2026-12-01",
+      "pushed_at": "2026-12-01T16:56:30Z",
+      "repo": "NichlasEk/Messiah-PS4",
+      "stars": 0,
+      "url": "https://github.com/NichlasEk/Messiah-PS4"
+    },
     "nichlasek/opentyrian_ps4": {
       "description": "Native OpenOrbis PS4 port of the vertical shooter OpenTyrian",
       "found_at": "2026-11-28",
@@ -911,6 +927,14 @@
       "repo": "NichlasEk/OrbisRecompProvisioner",
       "stars": 0,
       "url": "https://github.com/NichlasEk/OrbisRecompProvisioner"
+    },
+    "nichlasek/ps2_2_ps4": {
+      "description": "Exploring PlayStation 2 static recompilation for PS4 with OpenOrbis",
+      "found_at": "2026-12-01",
+      "pushed_at": "2026-12-01T14:13:40Z",
+      "repo": "NichlasEk/PS2_2_PS4",
+      "stars": 1,
+      "url": "https://github.com/NichlasEk/PS2_2_PS4"
     },
     "nichlasek/psydoom-ps4": {
       "description": "Native OpenOrbis PS4 port of PsyDoom with source-built OpenGNM/PSBC Vulkan rendering. Physical PS4 validation pending.",
@@ -991,6 +1015,14 @@
       "repo": "Prathewsh/gravityrush_pc",
       "stars": 7,
       "url": "https://github.com/Prathewsh/gravityrush_pc"
+    },
+    "ps4-ports/ps4-ports": {
+      "description": "Native PS4 (GoldHEN) ports of classic games built with OpenOrbis: Super Mario World and The Legend of Zelda: A Link to the Past. Not emulators. Based on snesrev/smw and snesrev/zelda3 (MIT). Fan project, non-profit. Support: discord.gg/KZgG2Cx9tV",
+      "found_at": "2026-12-01",
+      "pushed_at": "2026-12-01T22:56:34Z",
+      "repo": "Ps4-Ports/PS4-Ports",
+      "stars": 0,
+      "url": "https://github.com/Ps4-Ports/PS4-Ports"
     },
     "purplegitty/littlebigplanet-3-recompiled": {
       "description": "Native Windows port of LittleBigPlanet 3 (PS4), built with AI assistance. Runs the game’s own code from your legally owned dump through reimplemented PS4 system libraries and shadPS4’s GPU emulation. No game files included.",
@@ -1112,6 +1144,14 @@
       "stars": 0,
       "url": "https://github.com/robertoqimin/battride-war-sousei-port"
     },
+    "rozehighspeed3501/uncharted-the-nathan-drake-collection-pc-port": {
+      "description": "Play Uncharted: The Nathan Drake Collection natively on Windows via PS4 runtime libraries and Vulkan, with 60 FPS and up to 4K output.",
+      "found_at": "2026-12-01",
+      "pushed_at": "2026-12-01T08:03:27Z",
+      "repo": "rozehighspeed3501/Uncharted-The-Nathan-Drake-Collection-PC-port",
+      "stars": 0,
+      "url": "https://github.com/rozehighspeed3501/Uncharted-The-Nathan-Drake-Collection-PC-port"
+    },
     "samuel-sslabs/port-integration": {
       "description": "Buscador e catálogo unificado de ports nativos, decompilações e recompilações estáticas de consoles para PC (PS5, PS4, Switch, Xbox 360, N64 e clássicos), com rastreamento em tempo real de releases do GitHub.",
       "found_at": "2026-10-18",
@@ -1135,6 +1175,14 @@
       "repo": "saulob/alienation-pc",
       "stars": 6,
       "url": "https://github.com/saulob/alienation-pc"
+    },
+    "saulob/god-of-war-sons-of-sparta-pc": {
+      "description": "God of War: Sons of Sparta native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+      "found_at": "2026-12-01",
+      "pushed_at": "2026-11-29T23:27:56Z",
+      "repo": "saulob/god-of-war-sons-of-sparta-pc",
+      "stars": 103,
+      "url": "https://github.com/saulob/god-of-war-sons-of-sparta-pc"
     },
     "saulob/odin-sphere-leifthrasir-pc": {
       "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
@@ -1383,6 +1431,14 @@
       "repo": "Wooloomooloo2/bloodborne_mac_port",
       "stars": 69,
       "url": "https://github.com/Wooloomooloo2/bloodborne_mac_port"
+    },
+    "wulu-epic/firstlight-host": {
+      "description": "Native PC port of inFamous First Light (PS4) - per-game HLE host runtime: the game's own x86-64 code runs natively, Orbis OS libs replaced, GNM/GCN to Vulkan. Tooling-only distribution (GPL-3.0, no game data).",
+      "found_at": "2026-12-01",
+      "pushed_at": "2026-12-01T22:34:08Z",
+      "repo": "wulu-epic/firstlight-host",
+      "stars": 0,
+      "url": "https://github.com/wulu-epic/firstlight-host"
     },
     "yerasuu/psport": {
       "description": "psport is a fork of bloodborne_pc(bbport), the native Linux port of Bloodborne, taken past one game.",
