@@ -584,6 +584,14 @@
       "stars": 4,
       "url": "https://github.com/iHaiDeeZ/ConkerLR-PS4"
     },
+    "ihaideez/gow-ascension-ps4": {
+      "description": "God of War: Ascension static recompilation for the PS4 - abandoned because of performance (source and performance tests)",
+      "found_at": "2026-12-03",
+      "pushed_at": "2026-12-02T06:48:55Z",
+      "repo": "iHaiDeeZ/GoW-Ascension-PS4",
+      "stars": 0,
+      "url": "https://github.com/iHaiDeeZ/GoW-Ascension-PS4"
+    },
     "ihaideez/smw": {
       "description": "SMW: Super Mario Bros. Wonder Recomp on jailbroken PS4 (GoldHEN). Native static recomp, RADV Vulkan, FSR 1, L3+R3 quick menu, 4 players. Bring your own dump.",
       "found_at": "2026-10-18",
@@ -1224,6 +1232,14 @@
       "stars": 4,
       "url": "https://github.com/schans-arg/UFC4-PC-Port"
     },
+    "skysbed/pcps4": {
+      "description": "Run PC (Windows) games on a jailbroken PS4 — Wine, ported to OrbisOS",
+      "found_at": "2026-12-03",
+      "pushed_at": "2026-12-02T07:24:36Z",
+      "repo": "Skysbed/PCPS4",
+      "stars": 8,
+      "url": "https://github.com/Skysbed/PCPS4"
+    },
     "skysbed/ps4-windows-games": {
       "description": "Run PC (Windows) games on a jailbroken PS4 — Wine, ported to OrbisOS",
       "found_at": "2026-10-30",
@@ -1439,6 +1455,14 @@
       "repo": "wulu-epic/firstlight-host",
       "stars": 0,
       "url": "https://github.com/wulu-epic/firstlight-host"
+    },
+    "yaphoa/rnc-pc": {
+      "description": "Ratchet and Clank (PS4) PC recomp",
+      "found_at": "2026-12-03",
+      "pushed_at": "2026-12-02T12:00:41Z",
+      "repo": "YAPhoa/rnc-pc",
+      "stars": 9,
+      "url": "https://github.com/YAPhoa/rnc-pc"
     },
     "yerasuu/psport": {
       "description": "psport is a fork of bloodborne_pc(bbport), the native Linux port of Bloodborne, taken past one game.",
