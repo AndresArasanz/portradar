@@ -344,6 +344,14 @@
       "stars": 0,
       "url": "https://github.com/drakenabarion/virtualon_pc"
     },
+    "dsxmello/bettersavage": {
+      "description": "Savage Wind Recomp (static recompilation of BotW 1.8.2) ported to the PS4 (GoldHEN): OpenOrbis, Mesa RADV on GNM, SDL3",
+      "found_at": "2026-12-04",
+      "pushed_at": "2026-12-04T03:16:04Z",
+      "repo": "dsxmello/BetterSavage",
+      "stars": 2,
+      "url": "https://github.com/dsxmello/BetterSavage"
+    },
     "dsxmello/savagewindps4": {
       "description": "Savage Wind Recomp (static recompilation of BotW 1.8.2) ported to the PS4 (GoldHEN): OpenOrbis, Mesa RADV on GNM, SDL3",
       "found_at": "2026-11-06",
@@ -663,6 +671,14 @@
       "repo": "iuliiagailova-cmyk/RnCPort",
       "stars": 0,
       "url": "https://github.com/iuliiagailova-cmyk/RnCPort"
+    },
+    "jamesdwise45-spec/jstars-vsplus-pc": {
+      "description": "J-Stars Victory VS+ (PS4) on PC: our shadPS4-based port with fixes, tools and rollback online. Bring your own copy; no game files here.",
+      "found_at": "2026-12-04",
+      "pushed_at": "2026-12-04T05:26:34Z",
+      "repo": "jamesdwise45-spec/jstars-vsplus-pc",
+      "stars": 0,
+      "url": "https://github.com/jamesdwise45-spec/jstars-vsplus-pc"
     },
     "joaopradott-spec/tpslauncher": {
       "description": "Port do TLauncher (Minecraft Java Launcher) para PS4 desbloqueado (Homebrew PKG / Orbis).",
@@ -1383,6 +1399,14 @@
       "repo": "uomar8/pcsx_rearmed-ps4",
       "stars": 0,
       "url": "https://github.com/uomar8/pcsx_rearmed-ps4"
+    },
+    "v00zi/refamous": {
+      "description": "inFAMOUS Second Son on bbport's engine: a native Windows port that runs the game's own PS4 code directly and translates its graphics to Vulkan, with game memory the GPU reads in place. Work in progress; bring your own 01.07 dump.",
+      "found_at": "2026-12-04",
+      "pushed_at": "2026-12-03T17:40:38Z",
+      "repo": "V00zi/reFAMOUS",
+      "stars": 0,
+      "url": "https://github.com/V00zi/reFAMOUS"
     },
     "vantageex/infamous-first-light-pc": {
       "description": "Unofficial native PC port of inFAMOUS First Light (PS4). Bring your own game dump - no game files included.",
