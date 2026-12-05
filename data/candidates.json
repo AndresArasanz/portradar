@@ -672,6 +672,14 @@
       "stars": 0,
       "url": "https://github.com/iuliiagailova-cmyk/RnCPort"
     },
+    "jackoconner45/snes-ps4-recomp": {
+      "description": "Automated SNES ROM to PS4 .pkg static recompiler CLI and OpenGNM runtime",
+      "found_at": "2026-12-05",
+      "pushed_at": "2026-12-04T21:44:48Z",
+      "repo": "jackoconner45/snes-ps4-recomp",
+      "stars": 0,
+      "url": "https://github.com/jackoconner45/snes-ps4-recomp"
+    },
     "jamesdwise45-spec/jstars-vsplus-pc": {
       "description": "J-Stars Victory VS+ (PS4) on PC: our shadPS4-based port with fixes, tools and rollback online. Bring your own copy; no game files here.",
       "found_at": "2026-12-04",

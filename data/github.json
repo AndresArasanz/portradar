@@ -11,7 +11,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1415622546,
-      "stars": 2140,
+      "stars": 2149,
       "status_changed_at": "2026-12-04",
       "status_text": "the game can be finished from start to end (first done in v0.60.3: the last colossus, the ending and the credits, with high quality textures, PS4 Pro mode and 60 FPS on)."
     },
@@ -26,7 +26,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416121528,
-      "stars": 313,
+      "stars": 314,
       "status_changed_at": null,
       "status_text": null
     },
@@ -41,7 +41,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1399236672,
-      "stars": 4258,
+      "stars": 4268,
       "status_changed_at": "2026-10-29",
       "status_text": "experimental, playable. The game boots, loads saves and plays (the Hunter's Dream and several areas of Yharnam were played with it) with sound, gamepad and saving. A full play-through has not been verified. Tested thoroughly: AMD Radeon RX 7800 XT (Linux with Mesa/RADV, and…"
     },
@@ -56,7 +56,7 @@
       "renamed_to": "FelipePrado0/SpartanPort",
       "replaced": false,
       "repo_id": 1409580064,
-      "stars": 5111,
+      "stars": 5120,
       "status_changed_at": null,
       "status_text": null
     },
@@ -71,7 +71,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1415782260,
-      "stars": 773,
+      "stars": 774,
       "status_changed_at": null,
       "status_text": "playable. Menus, Adventure and Arcade, races, sound, cutscenes, Xbox/SDL controllers and keyboard, saving, the community patches (60 FPS, no motion blur), restart from the in-game menu, and the game's DLC from your own packages (optional). Internal resolution from 480p to…"
     },
@@ -95,13 +95,13 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-12-03T15:35:36Z",
+      "pushed_at": "2026-12-04T14:24:38Z",
       "release_date": "2026-12-03",
       "release_tag": "v1.6.4",
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416842013,
-      "stars": 308,
+      "stars": 311,
       "status_changed_at": null,
       "status_text": null
     },
@@ -125,13 +125,13 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-12-04T05:44:14Z",
-      "release_date": "2026-12-03",
-      "release_tag": "beta-2026.12.03-64677b3",
+      "pushed_at": "2026-12-05T08:48:28Z",
+      "release_date": "2026-12-05",
+      "release_tag": "v2026.12.05-6eeab66",
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1418054191,
-      "stars": 1308,
+      "stars": 1315,
       "status_changed_at": "2026-12-01",
       "status_text": "Boot, title, intro and gameplay: ✅ Works; Second Son played through, with climbing, running, powers and cutscenes · inFAMOUS First Light (CUSA00575 1.04): ✅ Plays, with its own saves, settings, mods, DLC and trophies · European edition (CUSA00004 1.07): ✅ Every US 1.07 feature…"
     },
@@ -161,7 +161,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1408557215,
-      "stars": 2593,
+      "stars": 2603,
       "status_changed_at": null,
       "status_text": null
     },
@@ -191,7 +191,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1418803345,
-      "stars": 617,
+      "stars": 623,
       "status_changed_at": null,
       "status_text": null
     },
@@ -206,7 +206,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1407727187,
-      "stars": 5829,
+      "stars": 5851,
       "status_changed_at": null,
       "status_text": null
     },
@@ -221,10 +221,10 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1419982962,
-      "stars": 2415,
+      "stars": 2424,
       "status_changed_at": null,
       "status_text": null
     }
   },
-  "updated_at": "2026-12-04T05:55:44Z"
+  "updated_at": "2026-12-05T14:19:54Z"
 }
