@@ -304,6 +304,14 @@
       "stars": 0,
       "url": "https://github.com/Darschnid479/codolonline"
     },
+    "datemasanaga/basara4-sumeragi-port-applesilicon": {
+      "description": "Sengoku Basara 4 Sumeragi (PS4, CUSA01159) macOS Apple Silicon native port & trilingual SwiftUI .app launcher",
+      "found_at": "2026-12-06",
+      "pushed_at": "2026-12-06T06:19:45Z",
+      "repo": "DateMasanaga/basara4-Sumeragi-Port-AppleSilicon",
+      "stars": 1,
+      "url": "https://github.com/DateMasanaga/basara4-Sumeragi-Port-AppleSilicon"
+    },
     "datemasanaga/driveclub-port-applesilicon-zh-cn": {
       "description": "Driveclub (PS4, Simplified Chinese) native port running on Apple Silicon Macs under Rosetta 2 - fork of BlackLineInteractive/Driveclub-Port with GPU fixes and performance work",
       "found_at": "2026-10-24",
@@ -1543,6 +1551,14 @@
       "repo": "ZuanCrisp/SpartanPort",
       "stars": 0,
       "url": "https://github.com/ZuanCrisp/SpartanPort"
+    },
+    "zxythez/project-maderfakir": {
+      "description": "Experimental PS4-to-Android static recompilation research targeting ARM64 and Snapdragon devices.",
+      "found_at": "2026-12-06",
+      "pushed_at": "2026-12-06T06:06:52Z",
+      "repo": "zXythez/Project-Maderfakir",
+      "stars": 0,
+      "url": "https://github.com/zXythez/Project-Maderfakir"
     }
   }
 }
