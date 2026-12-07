@@ -160,6 +160,14 @@
       "stars": 0,
       "url": "https://github.com/braito4/sotc-mac"
     },
+    "bses2018/dw8port": {
+      "description": "Native PC port of the PS4 version of Dynasty Warriors 8: Xtreme Legends CE (bring your own game files)",
+      "found_at": "2026-12-07",
+      "pushed_at": "2026-12-07T06:43:17Z",
+      "repo": "bses2018/dw8port",
+      "stars": 0,
+      "url": "https://github.com/bses2018/dw8port"
+    },
     "cadugimenes/sanctuaryport": {
       "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
       "found_at": "2026-11-11",
