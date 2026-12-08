@@ -800,6 +800,14 @@
       "stars": 0,
       "url": "https://github.com/lapothecary/bloodborne-pc-vulkan"
     },
+    "lazaer-yzy/ds3-recomp": {
+      "description": "Dark Souls III (PS4) statically recompiled to native Android arm64. Tested on Snapdragon/Adreno only. Dual-screen HUD for the AYN Thor. Bring your own game.",
+      "found_at": "2026-12-08",
+      "pushed_at": "2026-12-08T02:20:34Z",
+      "repo": "Lazaer-YZY/ds3-recomp",
+      "stars": 1,
+      "url": "https://github.com/Lazaer-YZY/ds3-recomp"
+    },
     "lilbigjp/sixfret": {
       "description": "Six Fret: an unofficial native PC port of Guitar Hero Live (PS4). No game files included.",
       "found_at": "2026-11-15",
@@ -895,6 +903,14 @@
       "repo": "momochan32/ctr-on-mac",
       "stars": 0,
       "url": "https://github.com/momochan32/ctr-on-mac"
+    },
+    "mpolizel/cgps4recomp": {
+      "description": "Concrete Genie PS4 Recomp",
+      "found_at": "2026-12-08",
+      "pushed_at": "2026-12-08T14:17:19Z",
+      "repo": "mpolizel/CGPS4Recomp",
+      "stars": 0,
+      "url": "https://github.com/mpolizel/CGPS4Recomp"
     },
     "nabiscan58/wwhd-recomp-ps4-port": {
       "description": "A PS4 Port of the WWHD Recomp project for PC.",
