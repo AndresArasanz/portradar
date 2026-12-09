@@ -1288,6 +1288,14 @@
       "stars": 4,
       "url": "https://github.com/schans-arg/UFC4-PC-Port"
     },
+    "schmullus1/project-booby": {
+      "description": "A mod to enable the alternate English dub of Ace Combat 5 on multiple recomps using assets from the PS4 port.",
+      "found_at": "2026-12-09",
+      "pushed_at": "2026-12-09T06:46:47Z",
+      "repo": "Schmullus1/project-booby",
+      "stars": 1,
+      "url": "https://github.com/Schmullus1/project-booby"
+    },
     "skysbed/pcps4": {
       "description": "Run PC (Windows) games on a jailbroken PS4 — Wine, ported to OrbisOS",
       "found_at": "2026-12-03",
@@ -1559,6 +1567,22 @@
       "repo": "Ziran123lst/divaft_Android",
       "stars": 0,
       "url": "https://github.com/Ziran123lst/divaft_Android"
+    },
+    "ziran123lst/divaxhdandroidaot": {
+      "description": "Project DIVA X HD (CUSA02908) native AOT port - arm64 recompiled from PS4 eboot",
+      "found_at": "2026-12-09",
+      "pushed_at": "2026-12-09T10:14:59Z",
+      "repo": "Ziran123lst/DivaXHDAndroidAOT",
+      "stars": 0,
+      "url": "https://github.com/Ziran123lst/DivaXHDAndroidAOT"
+    },
+    "zitounao/watch_dogs_macos": {
+      "description": "Native Apple Silicon port of Watch Dogs (PS4) by static recompilation - Bring your own copy!",
+      "found_at": "2026-12-09",
+      "pushed_at": "2026-12-08T22:58:32Z",
+      "repo": "zitounao/Watch_Dogs_MacOs",
+      "stars": 0,
+      "url": "https://github.com/zitounao/Watch_Dogs_MacOs"
     },
     "zornetta/ufc3-multiplayer-setup-guide": {
       "description": "Complete setup and multiplayer troubleshooting guide for EA SPORTS UFC 3 native PS4 PC port",

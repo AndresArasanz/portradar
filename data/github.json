@@ -5,13 +5,13 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-12-03T17:43:13Z",
-      "release_date": "2026-12-03",
-      "release_tag": "v0.79.1",
+      "pushed_at": "2026-12-09T13:34:35Z",
+      "release_date": "2026-12-09",
+      "release_tag": "v0.80",
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1415622546,
-      "stars": 2168,
+      "stars": 2177,
       "status_changed_at": "2026-12-04",
       "status_text": "the game can be finished from start to end (first done in v0.60.3: the last colossus, the ending and the credits, with high quality textures, PS4 Pro mode and 60 FPS on)."
     },
@@ -26,7 +26,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416121528,
-      "stars": 317,
+      "stars": 319,
       "status_changed_at": null,
       "status_text": null
     },
@@ -41,7 +41,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1399236672,
-      "stars": 4283,
+      "stars": 4286,
       "status_changed_at": "2026-10-29",
       "status_text": "experimental, playable. The game boots, loads saves and plays (the Hunter's Dream and several areas of Yharnam were played with it) with sound, gamepad and saving. A full play-through has not been verified. Tested thoroughly: AMD Radeon RX 7800 XT (Linux with Mesa/RADV, and…"
     },
@@ -56,7 +56,7 @@
       "renamed_to": "FelipePrado0/SpartanPort",
       "replaced": false,
       "repo_id": 1409580064,
-      "stars": 5136,
+      "stars": 5148,
       "status_changed_at": null,
       "status_text": null
     },
@@ -71,7 +71,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1415782260,
-      "stars": 780,
+      "stars": 783,
       "status_changed_at": null,
       "status_text": "playable. Menus, Adventure and Arcade, races, sound, cutscenes, Xbox/SDL controllers and keyboard, saving, the community patches (60 FPS, no motion blur), restart from the in-game menu, and the game's DLC from your own packages (optional). Internal resolution from 480p to…"
     },
@@ -86,7 +86,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1419442607,
-      "stars": 281,
+      "stars": 283,
       "status_changed_at": "2026-10-20",
       "status_text": "Current release: 0.1.9 (notes). What's new since 0.1.6:"
     },
@@ -101,7 +101,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416842013,
-      "stars": 317,
+      "stars": 318,
       "status_changed_at": null,
       "status_text": null
     },
@@ -116,7 +116,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1417228030,
-      "stars": 197,
+      "stars": 198,
       "status_changed_at": null,
       "status_text": "Boot, abertura com créditos e legendas: ✅ Funciona · Título, menu e gameplay: ✅ 30 FPS, 1080p nativo · Áudio: ✅ Com o libSceNgs2.sprx do firmware do seu console + Audio3d reimplementado · Idioma: ✅ Escolhido no launcher (legendas e menus em português testados) · Controle: ✅…"
     },
@@ -125,13 +125,13 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-12-08T15:17:30Z",
+      "pushed_at": "2026-12-09T09:03:37Z",
       "release_date": "2026-12-05",
       "release_tag": "v2026.12.05-6eeab66",
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1418054191,
-      "stars": 1329,
+      "stars": 1334,
       "status_changed_at": "2026-12-01",
       "status_text": "Boot, title, intro and gameplay: ✅ Works; Second Son played through, with climbing, running, powers and cutscenes · inFAMOUS First Light (CUSA00575 1.04): ✅ Plays, with its own saves, settings, mods, DLC and trophies · European edition (CUSA00004 1.07): ✅ Every US 1.07 feature…"
     },
@@ -146,7 +146,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416366647,
-      "stars": 629,
+      "stars": 632,
       "status_changed_at": null,
       "status_text": "Boot, menu, intro e gameplay: ✅ Funciona; sessões de 10+ minutos sem falhas · Imagem: ✅ Nativa, 1080p, sem tremores; SMAA, RCAS/CAS e ajustes de cor opcionais · Áudio: ✅ Com o libSceNgs2.sprx do firmware do seu console · Controle: ✅ DualSense, DualShock 4, Xbox e 8BitDo via…"
     },
@@ -161,7 +161,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1408557215,
-      "stars": 2624,
+      "stars": 2630,
       "status_changed_at": null,
       "status_text": null
     },
@@ -191,7 +191,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1418803345,
-      "stars": 653,
+      "stars": 658,
       "status_changed_at": null,
       "status_text": null
     },
@@ -206,7 +206,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1407727187,
-      "stars": 5894,
+      "stars": 5916,
       "status_changed_at": null,
       "status_text": null
     },
@@ -221,10 +221,10 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1419982962,
-      "stars": 2440,
+      "stars": 2448,
       "status_changed_at": null,
       "status_text": null
     }
   },
-  "updated_at": "2026-12-08T16:40:38Z"
+  "updated_at": "2026-12-09T18:55:58Z"
 }
