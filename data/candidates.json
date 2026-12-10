@@ -160,6 +160,14 @@
       "stars": 0,
       "url": "https://github.com/braito4/sotc-mac"
     },
+    "brendongl/ssbu-ps4-pro": {
+      "description": "Super Smash Bros. Ultimate static recomp for jailbroken PS4 Pro (Boost Mode on). Performance fork of iHaiDeeZ/SSBU with a one-command builder for Windows (WSL 2) and Linux. Source only: build it from your own dump. Goal: stable 60 fps in 2v2, items off.",
+      "found_at": "2026-12-10",
+      "pushed_at": "2026-12-10T03:00:09Z",
+      "repo": "brendongl/ssbu-ps4-pro",
+      "stars": 0,
+      "url": "https://github.com/brendongl/ssbu-ps4-pro"
+    },
     "bses2018/dw8port": {
       "description": "Native PC port of the PS4 version of Dynasty Warriors 8: Xtreme Legends CE (bring your own game files)",
       "found_at": "2026-12-07",
@@ -928,6 +936,14 @@
       "stars": 10,
       "url": "https://github.com/nakaionyt/ShadowOfTheColossus-PC-FrameGen"
     },
+    "narezy/umg": {
+      "description": "untitled momentum game: a fast movement shooter on a Roblox-style baseplate. Godot 4.7, plus a native PS4 homebrew port.",
+      "found_at": "2026-12-10",
+      "pushed_at": "2026-12-10T19:59:34Z",
+      "repo": "narezy/UMG",
+      "stars": 1,
+      "url": "https://github.com/narezy/UMG"
+    },
     "neiove/sm64coopdx-ps4": {
       "description": "Unofficial PS4 homebrew port of sm64coopdx, built with OpenOrbis. Play Super Mario 64 online co-op natively on a jailbroken PS4, with Lua mods and DynOS packs. No ROM included.",
       "found_at": "2026-11-17",
@@ -967,6 +983,14 @@
       "repo": "NichlasEk/Descent-PS4",
       "stars": 0,
       "url": "https://github.com/NichlasEk/Descent-PS4"
+    },
+    "nichlasek/euthersphere": {
+      "description": "Pure C99 cross-play networking middleware (Lockstep, Virtual LAN & Relay) connecting PC and PS4 homebrew/recomp games",
+      "found_at": "2026-12-10",
+      "pushed_at": "2026-12-10T18:23:48Z",
+      "repo": "NichlasEk/EutherSphere",
+      "stars": 0,
+      "url": "https://github.com/NichlasEk/EutherSphere"
     },
     "nichlasek/messiah-ps4": {
       "description": "Research toward a native PS4 port of Shiny Messiah (2000); asset inventory and technical investigation, not playable yet.",
@@ -1239,6 +1263,14 @@
       "repo": "saulob/alienation-pc",
       "stars": 6,
       "url": "https://github.com/saulob/alienation-pc"
+    },
+    "saulob/catherine-full-body-pc": {
+      "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
+      "found_at": "2026-12-10",
+      "pushed_at": "2026-12-10T02:59:33Z",
+      "repo": "saulob/catherine-full-body-pc",
+      "stars": 41,
+      "url": "https://github.com/saulob/catherine-full-body-pc"
     },
     "saulob/god-of-war-sons-of-sparta-pc": {
       "description": "God of War: Sons of Sparta native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
