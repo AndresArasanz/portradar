@@ -120,6 +120,14 @@
       "stars": 0,
       "url": "https://github.com/bc160201983/Matterfall-PC-port"
     },
+    "beveltipdrip/medievil-dans-revival": {
+      "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+      "found_at": "2026-12-11",
+      "pushed_at": "2026-12-11T07:49:51Z",
+      "repo": "BevelTipDrip/medievil-dans-revival",
+      "stars": 116,
+      "url": "https://github.com/BevelTipDrip/medievil-dans-revival"
+    },
     "bgbrhrwatchinovo/dusklight-ps4": {
       "description": "Native PS4 port of Dusklight (decomp PC port) – no emulator. Runs on GoldHEN at up to 60 FPS with PlayStation buttons, Wii U style HUD and optional HD textures. No game data or keys included: bring your own GameCube/Wii disc dump; the Setup Studio builds the PS4 package on your PC.",
       "found_at": "2026-10-18",
@@ -1376,6 +1384,14 @@
       "stars": 3,
       "url": "https://github.com/sumadeumas/pso-plus-recomp"
     },
+    "sumeriangod/tearaway-native": {
+      "description": "Unofficial Windows port of Tearaway Unfolded for PS4. Requires your own EU or USA 1.04 game files.",
+      "found_at": "2026-12-11",
+      "pushed_at": "2026-12-11T12:02:54Z",
+      "repo": "sumeriangod/tearaway-native",
+      "stars": 0,
+      "url": "https://github.com/sumeriangod/tearaway-native"
+    },
     "szdtkk/yakuza-kiwami-ptbr-ps4": {
       "description": "Port simples da tradução PT-BR do Yakuza Kiwami (PC → PS4)",
       "found_at": "2026-10-18",
@@ -1519,6 +1535,14 @@
       "repo": "VladZ97/fifa16_mac_port",
       "stars": 0,
       "url": "https://github.com/VladZ97/fifa16_mac_port"
+    },
+    "vorlain/psrecomp-autotoolkits": {
+      "description": "Automated PS2, PSP, and PS3 static recompilation toolkits with clean-room C++20 runtimes, RSX/GS render audits, audio, & DualSense/DualShock/XInput/KBM support (PS4 coming soon)",
+      "found_at": "2026-12-11",
+      "pushed_at": "2026-12-11T19:40:16Z",
+      "repo": "Vorlain/PSRecomp-AutoToolkits",
+      "stars": 3,
+      "url": "https://github.com/Vorlain/PSRecomp-AutoToolkits"
     },
     "voronbuildstart/recomp4ps4": {
       "description": "Build your own PS4 packages for Harvest Moon 64 and Mario Party 3 from your ROM dump (static recompilation). GTK3 GUI + CLI, one-click fresh-machine setup. GPLv3. No game content.",
