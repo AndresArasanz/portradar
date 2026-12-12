@@ -144,6 +144,14 @@
       "stars": 78,
       "url": "https://github.com/BlackLineInteractive/Driveclub-Port"
     },
+    "blanckentyt/geometry-dash-ps4-port": {
+      "description": "Geometry Dash by RobTop (the PC Steam version) running on PS4. Unofficial port with geode  controls: - L2 + L1 + R2 + R1: switch to mouse mode - Triangle: open the on-screen keyboard  Changes: - Optimization added - Geode added - New background (the old one looked pixelated)",
+      "found_at": "2026-12-12",
+      "pushed_at": "2026-12-12T08:48:13Z",
+      "repo": "blanckentyt/geometry-dash-ps4-port",
+      "stars": 0,
+      "url": "https://github.com/blanckentyt/geometry-dash-ps4-port"
+    },
     "bloodborne-native/bbcpu": {
       "description": "Runs x86-64 PS4 game code on arm64: interpreter, translator and recompiled-code runtime",
       "found_at": "2026-11-03",
@@ -1631,6 +1639,14 @@
       "repo": "Ziran123lst/DivaXHDAndroidAOT",
       "stars": 0,
       "url": "https://github.com/Ziran123lst/DivaXHDAndroidAOT"
+    },
+    "ziran123lst/futuretone-recomp": {
+      "description": "Hatsune Miku Project DIVA Future Tone DX (PS4 CUSA08053) native Windows PC port - bbport engine, zero AOT, guest x86-64 native + HLE + Vulkan",
+      "found_at": "2026-12-12",
+      "pushed_at": "2026-12-12T11:37:22Z",
+      "repo": "Ziran123lst/futuretone-recomp",
+      "stars": 0,
+      "url": "https://github.com/Ziran123lst/futuretone-recomp"
     },
     "zitounao/watch_dogs_macos": {
       "description": "Native Apple Silicon port of Watch Dogs (PS4) by static recompilation - Bring your own copy!",
