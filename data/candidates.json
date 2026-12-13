@@ -752,6 +752,14 @@
       "stars": 0,
       "url": "https://github.com/johnnygentoo/MaxiboostPort"
     },
+    "jojo-chaechae/theseus": {
+      "description": "Static recompilation framework: Switch games to native programs (Linux, PS4)",
+      "found_at": "2026-12-13",
+      "pushed_at": "2026-12-13T06:13:48Z",
+      "repo": "jojo-chaechae/theseus",
+      "stars": 0,
+      "url": "https://github.com/jojo-chaechae/theseus"
+    },
     "jolly-baron/jb-ps4recomp": {
       "description": "PS4 Recompilator",
       "found_at": "2026-11-26",
