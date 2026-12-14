@@ -120,6 +120,14 @@
       "stars": 0,
       "url": "https://github.com/bc160201983/Matterfall-PC-port"
     },
+    "benexdrake/snes2ps4recomp": {
+      "description": "Build a PS4 pkg from an SNES static recompilation (snesrecomp) project. Bring your own ROM.",
+      "found_at": "2026-12-14",
+      "pushed_at": "2026-12-14T12:47:23Z",
+      "repo": "Benexdrake/snes2ps4recomp",
+      "stars": 0,
+      "url": "https://github.com/Benexdrake/snes2ps4recomp"
+    },
     "beveltipdrip/medievil-dans-revival": {
       "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
       "found_at": "2026-12-11",
@@ -319,6 +327,14 @@
       "repo": "danilenko22/NBA-LIVE-19-PS4-PORT-WINDOWS",
       "stars": 0,
       "url": "https://github.com/danilenko22/NBA-LIVE-19-PS4-PORT-WINDOWS"
+    },
+    "dannybandz2049/shadowslop-pc-enhanced": {
+      "description": "SHADOWSLOP is an unofficial Windows edition of Lesca's Killzone Shadow Fall PC port. No game files included. Requires your own PS4 copy at version 01.81.",
+      "found_at": "2026-12-14",
+      "pushed_at": "2026-12-14T22:24:24Z",
+      "repo": "DannyBandz2049/shadowslop-pc-enhanced",
+      "stars": 0,
+      "url": "https://github.com/DannyBandz2049/shadowslop-pc-enhanced"
     },
     "darkuni/super-stardust-ultra-recomp": {
       "description": "A recompilation of a PS4 game.",
@@ -815,6 +831,14 @@
       "repo": "KSOFCCS/AoOni-PS4",
       "stars": 1,
       "url": "https://github.com/KSOFCCS/AoOni-PS4"
+    },
+    "ksofccs/funkinnative": {
+      "description": "Native PS4 port of Friday Night Funkin' 0.8.7 with a new Orbis backend for Lime. Game assets not included.",
+      "found_at": "2026-12-14",
+      "pushed_at": "2026-12-14T19:06:05Z",
+      "repo": "KSOFCCS/FunkinNative",
+      "stars": 1,
+      "url": "https://github.com/KSOFCCS/FunkinNative"
     },
     "lagazyt/lz-launcher": {
       "description": "Biblioteca e launcher para jogos recompilados (ports de PS4, PS3 e Xbox) e jogos de PC, com capas automáticas, tempo de jogo e atualização automática - criado por Lagaz",
@@ -1423,6 +1447,14 @@
       "repo": "tabnul/the-last-guardian-definitive",
       "stars": 12,
       "url": "https://github.com/tabnul/the-last-guardian-definitive"
+    },
+    "the-drk/totk-ps4-lab": {
+      "description": "Asset-free engineering lab for assessing a native TOTK PS4 port using ps4-kit. Not a playable port; no game files.",
+      "found_at": "2026-12-14",
+      "pushed_at": "2026-12-14T09:08:23Z",
+      "repo": "the-drk/totk-ps4-lab",
+      "stars": 0,
+      "url": "https://github.com/the-drk/totk-ps4-lab"
     },
     "thegh0sts/deadpool-ps4-port": {
       "description": "Deadpool (PS4) native port for Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer",
