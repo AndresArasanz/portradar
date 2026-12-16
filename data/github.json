@@ -11,7 +11,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1415622546,
-      "stars": 2203,
+      "stars": 2214,
       "status_changed_at": "2026-12-04",
       "status_text": "the game can be finished from start to end (first done in v0.60.3: the last colossus, the ending and the credits, with high quality textures, PS4 Pro mode and 60 FPS on)."
     },
@@ -35,13 +35,13 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-10-28T23:56:07Z",
-      "release_date": "2026-10-28",
-      "release_tag": "0.7",
+      "pushed_at": "2026-12-15T14:21:26Z",
+      "release_date": "2026-12-15",
+      "release_tag": "0.8-pre1",
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1399236672,
-      "stars": 4303,
+      "stars": 4309,
       "status_changed_at": "2026-10-29",
       "status_text": "experimental, playable. The game boots, loads saves and plays (the Hunter's Dream and several areas of Yharnam were played with it) with sound, gamepad and saving. A full play-through has not been verified. Tested thoroughly: AMD Radeon RX 7800 XT (Linux with Mesa/RADV, and…"
     },
@@ -50,13 +50,13 @@
       "fork": true,
       "fork_of": "Supermedo/bloodborne_pc",
       "missing": false,
-      "pushed_at": "2026-12-01T02:49:06Z",
-      "release_date": "2026-11-23",
-      "release_tag": "windows-v3.2.1-issue1422-test1",
+      "pushed_at": "2026-12-15T03:07:42Z",
+      "release_date": "2026-12-15",
+      "release_tag": "windows-v3.3.0",
       "renamed_to": "FelipePrado0/SpartanPort",
       "replaced": false,
       "repo_id": 1409580064,
-      "stars": 5166,
+      "stars": 5171,
       "status_changed_at": null,
       "status_text": null
     },
@@ -71,7 +71,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1415782260,
-      "stars": 787,
+      "stars": 786,
       "status_changed_at": null,
       "status_text": "playable. Menus, Adventure and Arcade, races, sound, cutscenes, Xbox/SDL controllers and keyboard, saving, the community patches (60 FPS, no motion blur), restart from the in-game menu, and the game's DLC from your own packages (optional). Internal resolution from 480p to…"
     },
@@ -95,13 +95,13 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-12-13T15:28:42Z",
-      "release_date": "2026-12-12",
-      "release_tag": "v1.7.0-arm64-adreno-pre8",
+      "pushed_at": "2026-12-15T21:29:54Z",
+      "release_date": "2026-12-15",
+      "release_tag": "v1.8.0",
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416842013,
-      "stars": 331,
+      "stars": 332,
       "status_changed_at": null,
       "status_text": null
     },
@@ -131,7 +131,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1418054191,
-      "stars": 1347,
+      "stars": 1348,
       "status_changed_at": "2026-12-01",
       "status_text": "Boot, title, intro and gameplay: ✅ Works; Second Son played through, with climbing, running, powers and cutscenes · inFAMOUS First Light (CUSA00575 1.04): ✅ Plays, with its own saves, settings, mods, DLC and trophies · European edition (CUSA00004 1.07): ✅ Every US 1.07 feature…"
     },
@@ -146,7 +146,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416366647,
-      "stars": 632,
+      "stars": 630,
       "status_changed_at": null,
       "status_text": "Boot, menu, intro e gameplay: ✅ Funciona; sessões de 10+ minutos sem falhas · Imagem: ✅ Nativa, 1080p, sem tremores; SMAA, RCAS/CAS e ajustes de cor opcionais · Áudio: ✅ Com o libSceNgs2.sprx do firmware do seu console · Controle: ✅ DualSense, DualShock 4, Xbox e 8BitDo via…"
     },
@@ -161,7 +161,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1408557215,
-      "stars": 2647,
+      "stars": 2651,
       "status_changed_at": null,
       "status_text": null
     },
@@ -191,7 +191,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1418803345,
-      "stars": 687,
+      "stars": 689,
       "status_changed_at": null,
       "status_text": null
     },
@@ -206,7 +206,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1407727187,
-      "stars": 5968,
+      "stars": 5977,
       "status_changed_at": null,
       "status_text": null
     },
@@ -221,10 +221,10 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1419982962,
-      "stars": 2469,
+      "stars": 2474,
       "status_changed_at": null,
       "status_text": null
     }
   },
-  "updated_at": "2026-12-14T22:32:37Z"
+  "updated_at": "2026-12-16T01:07:31Z"
 }

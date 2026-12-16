@@ -104,6 +104,14 @@
       "stars": 1,
       "url": "https://github.com/Astrr00/BloodbornePC"
     },
+    "audrey-cn/srwog-md-android": {
+      "description": "SRW OG: The Moon Dwellers — PS4 x86-64 to Android ARM64 AOT Static Recompilation, Turnip Vulkan & Direct Touch Port (BYOG Research)",
+      "found_at": "2026-12-16",
+      "pushed_at": "2026-12-15T15:14:51Z",
+      "repo": "Audrey-cn/srwog-md-android",
+      "stars": 1,
+      "url": "https://github.com/Audrey-cn/srwog-md-android"
+    },
     "azaihiryu/sumeragi_recomp": {
       "description": "A Recomp Port for Sengoku Basara 4 Sumeragi for PC, ported from PS4 Version",
       "found_at": "2026-10-18",
@@ -192,6 +200,14 @@
       "stars": 0,
       "url": "https://github.com/brendongl/ssbu-ps4-pro"
     },
+    "brontoguana/padportal": {
+      "description": "The easiest way to use a PS5 / PS4 controller (DualSense, DualShock 4) with Minecraft Bedrock Edition on Windows PC. No DS4Windows, no Steam, two clicks.",
+      "found_at": "2026-12-16",
+      "pushed_at": "2026-12-15T22:44:33Z",
+      "repo": "brontoguana/PadPortal",
+      "stars": 0,
+      "url": "https://github.com/brontoguana/PadPortal"
+    },
     "bses2018/dw8port": {
       "description": "Native PC port of the PS4 version of Dynasty Warriors 8: Xtreme Legends CE (bring your own game files)",
       "found_at": "2026-12-07",
@@ -199,6 +215,14 @@
       "repo": "bses2018/dw8port",
       "stars": 0,
       "url": "https://github.com/bses2018/dw8port"
+    },
+    "bubbleyt702/filezilla-ps4": {
+      "description": "Native PlayStation 4 port of the original FileZilla FTP client.",
+      "found_at": "2026-12-16",
+      "pushed_at": "2026-12-15T15:17:10Z",
+      "repo": "bubbleyt702/FileZilla-PS4",
+      "stars": 2,
+      "url": "https://github.com/bubbleyt702/FileZilla-PS4"
     },
     "cadugimenes/sanctuaryport": {
       "description": "Native PC port of Diablo III: Reaper of Souls – Ultimate Evil Edition (PS4). Local co-op for 4.",
@@ -255,6 +279,14 @@
       "repo": "ClaudioGodoi/UFC-4-PS4-PORT-LINUX",
       "stars": 0,
       "url": "https://github.com/ClaudioGodoi/UFC-4-PS4-PORT-LINUX"
+    },
+    "cooolbeenz/retrobox-ps4-field-notes": {
+      "description": "RetroBox field notes from a PS4 Pro running Linux. HDMI picture recovery, audio troubleshooting, emulator compatibility and native game recompilation tests.",
+      "found_at": "2026-12-16",
+      "pushed_at": "2026-12-15T22:18:13Z",
+      "repo": "Cooolbeenz/RetroBox-PS4-Field-Notes",
+      "stars": 0,
+      "url": "https://github.com/Cooolbeenz/RetroBox-PS4-Field-Notes"
     },
     "crepelover/superstardustultravr": {
       "description": "Super Stardust Ultra VR (PS4, PlayStation VR) on a PC VR headset: shadPS4 with evertec82's Farpoint OpenXR port, a 120 Hz world rate, visible point-sprite shots and Steam Frame controls. Bring your own copy of the game.",
@@ -543,6 +575,14 @@
       "repo": "GenryTheFox0/OrbisGlue",
       "stars": 0,
       "url": "https://github.com/GenryTheFox0/OrbisGlue"
+    },
+    "grownmanting/fzerogx-recomp-ps4": {
+      "description": "",
+      "found_at": "2026-12-16",
+      "pushed_at": "2026-12-15T20:56:59Z",
+      "repo": "Grownmanting/fzerogx-recomp-ps4",
+      "stars": 0,
+      "url": "https://github.com/Grownmanting/fzerogx-recomp-ps4"
     },
     "gtggdd4mzb-source/bbport-cn-fix": {
       "description": "bbport (Bloodborne native Windows port): CJK-locale startup fix + 4GB VRAM stable profile. Patch/config/docs only - no game files, no upstream binaries. GPL-2.0.",
