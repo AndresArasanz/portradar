@@ -648,6 +648,14 @@
       "stars": 0,
       "url": "https://github.com/ideathmaniac/ps4recomp"
     },
+    "ignavicxd/portal2-ps4": {
+      "description": "Portal 2 recompiled for PS4 (GoldHEN). No game files included: the PC installer builds them from your own Steam copy.",
+      "found_at": "2026-12-17",
+      "pushed_at": "2026-12-16T22:47:10Z",
+      "repo": "ignavicxd/Portal2-PS4",
+      "stars": 0,
+      "url": "https://github.com/ignavicxd/Portal2-PS4"
+    },
     "igoraugustohh/the-order-1886-pc-port": {
       "description": "The Order: 1886 rodando nativo no Windows 10/11: câmera cinematográfica original do PS4, NVIDIA DLSS, até 120 FPS, 23 idiomas e um launcher próprio.",
       "found_at": "2026-10-18",
