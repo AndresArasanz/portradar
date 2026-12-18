@@ -11,7 +11,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1415622546,
-      "stars": 2228,
+      "stars": 2234,
       "status_changed_at": "2026-12-04",
       "status_text": "the game can be finished from start to end (first done in v0.60.3: the last colossus, the ending and the credits, with high quality textures, PS4 Pro mode and 60 FPS on)."
     },
@@ -26,7 +26,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416121528,
-      "stars": 325,
+      "stars": 326,
       "status_changed_at": null,
       "status_text": null
     },
@@ -41,7 +41,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1399236672,
-      "stars": 4310,
+      "stars": 4312,
       "status_changed_at": "2026-10-29",
       "status_text": "experimental, playable. The game boots, loads saves and plays (the Hunter's Dream and several areas of Yharnam were played with it) with sound, gamepad and saving. A full play-through has not been verified. Tested thoroughly: AMD Radeon RX 7800 XT (Linux with Mesa/RADV, and…"
     },
@@ -56,7 +56,7 @@
       "renamed_to": "FelipePrado0/SpartanPort",
       "replaced": false,
       "repo_id": 1409580064,
-      "stars": 5179,
+      "stars": 5182,
       "status_changed_at": null,
       "status_text": null
     },
@@ -101,7 +101,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416842013,
-      "stars": 334,
+      "stars": 336,
       "status_changed_at": null,
       "status_text": null
     },
@@ -125,7 +125,7 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-12-12T01:29:03Z",
+      "pushed_at": "2026-12-17T23:51:57Z",
       "release_date": "2026-12-05",
       "release_tag": "v2026.12.05-6eeab66",
       "renamed_to": null,
@@ -140,13 +140,13 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-12-04T04:31:07Z",
+      "pushed_at": "2026-12-17T23:52:16Z",
       "release_date": "2026-11-14",
       "release_tag": "v2026.11.14-ee3327d",
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1416366647,
-      "stars": 630,
+      "stars": 631,
       "status_changed_at": null,
       "status_text": "Boot, menu, intro e gameplay: ✅ Funciona; sessões de 10+ minutos sem falhas · Imagem: ✅ Nativa, 1080p, sem tremores; SMAA, RCAS/CAS e ajustes de cor opcionais · Áudio: ✅ Com o libSceNgs2.sprx do firmware do seu console · Controle: ✅ DualSense, DualShock 4, Xbox e 8BitDo via…"
     },
@@ -161,7 +161,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1408557215,
-      "stars": 2655,
+      "stars": 2659,
       "status_changed_at": null,
       "status_text": null
     },
@@ -185,13 +185,13 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-12-12T21:24:14Z",
-      "release_date": "2026-12-12",
-      "release_tag": "v2.0.0",
+      "pushed_at": "2026-12-17T16:40:47Z",
+      "release_date": "2026-12-17",
+      "release_tag": "v2.1.0",
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1418803345,
-      "stars": 691,
+      "stars": 693,
       "status_changed_at": null,
       "status_text": null
     },
@@ -206,7 +206,7 @@
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1407727187,
-      "stars": 5987,
+      "stars": 5989,
       "status_changed_at": null,
       "status_text": null
     },
@@ -215,16 +215,16 @@
       "fork": false,
       "fork_of": null,
       "missing": false,
-      "pushed_at": "2026-11-28T21:11:53Z",
-      "release_date": "2026-11-28",
-      "release_tag": "v0.3.16",
+      "pushed_at": "2026-12-17T22:59:18Z",
+      "release_date": "2026-12-17",
+      "release_tag": "v0.3.17",
       "renamed_to": null,
       "replaced": false,
       "repo_id": 1419982962,
-      "stars": 2477,
+      "stars": 2479,
       "status_changed_at": null,
       "status_text": null
     }
   },
-  "updated_at": "2026-12-17T11:39:10Z"
+  "updated_at": "2026-12-18T11:16:14Z"
 }
