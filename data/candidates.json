@@ -80,6 +80,14 @@
       "stars": 0,
       "url": "https://github.com/Alonessam/bloodborne-w11-port"
     },
+    "alox-collab/gta-4_ps4-native": {
+      "description": "A native PlayStation 4 port of GTA IV focused on performance optimization, renderer improvements, and system-level engineering. Targeting stable 30 FPS, with 60 FPS as a stretch goal. Research-driven development with benchmarking and real-console validation.",
+      "found_at": "2026-12-19",
+      "pushed_at": "2026-12-18T22:15:19Z",
+      "repo": "alox-collab/GTA-4_PS4-native",
+      "stars": 0,
+      "url": "https://github.com/alox-collab/GTA-4_PS4-native"
+    },
     "andresarasanz/portradar": {
       "description": "Radar de ports nativos no oficiales de PS4 a PC publicados en GitHub, actualizado a diario sin IA",
       "found_at": "2026-10-18",
@@ -119,6 +127,14 @@
       "repo": "azaihiryu/sumeragi_recomp",
       "stars": 0,
       "url": "https://github.com/azaihiryu/sumeragi_recomp"
+    },
+    "bar-shemtov/personadancingrecomp": {
+      "description": "Native Apple Silicon static recompilation tools for Persona 3: Dancing in Moonlight. Requires your own decrypted PS4 game files.",
+      "found_at": "2026-12-19",
+      "pushed_at": "2026-12-19T08:55:41Z",
+      "repo": "bar-shemtov/PersonaDancingRecomp",
+      "stars": 0,
+      "url": "https://github.com/bar-shemtov/PersonaDancingRecomp"
     },
     "bc160201983/matterfall-pc-port": {
       "description": "Matterfall (PS4, CUSA02475) native PC port on the gow3_pc runtime: launcher with all quality/resolution settings, sky-light fix, PKG install. No game files included.",
@@ -263,6 +279,14 @@
       "repo": "ChanseyIsTheBest/peggle2-nx",
       "stars": 2,
       "url": "https://github.com/ChanseyIsTheBest/peggle2-nx"
+    },
+    "charliebear31/beat-the-boss-collection": {
+      "description": "Fan-made PC port of the Beat the Boss phone games in one launcher (BTB3/4 in the works; PS4, Xbox 360 and Wii U coming)",
+      "found_at": "2026-12-19",
+      "pushed_at": "2026-12-18T22:26:00Z",
+      "repo": "Charliebear31/beat-the-boss-collection",
+      "stars": 0,
+      "url": "https://github.com/Charliebear31/beat-the-boss-collection"
     },
     "chavez46/shadps4-emulator-ps4-pc-portable-bloodborne-60fps-pl": {
       "description": "Shadps4 Emulator Ps4 PC Portable Bloodborne 60fps Pl [2026] — Standalone Windows 10/11 (x64) Release, Setup & Config",
@@ -1064,6 +1088,14 @@
       "stars": 4,
       "url": "https://github.com/neiove/Sonic-Unleashed-Recompiled-Ps4"
     },
+    "nichlasek/alephone_ps4": {
+      "description": "Native OpenOrbis PlayStation 4 port of Aleph One 1.12b1 (Marathon trilogy engine), Piglet-free sceVideoOut + OpenAL Soft 1.23.1",
+      "found_at": "2026-12-19",
+      "pushed_at": "2026-12-19T09:40:25Z",
+      "repo": "NichlasEk/AlephOne_PS4",
+      "stars": 0,
+      "url": "https://github.com/NichlasEk/AlephOne_PS4"
+    },
     "nichlasek/avp-ps4": {
       "description": "Native Aliens versus Predator (1999) source port for PS4 / OpenOrbis. Bring your own game data.",
       "found_at": "2026-10-18",
@@ -1695,6 +1727,14 @@
       "repo": "yerasuu/psport",
       "stars": 1,
       "url": "https://github.com/yerasuu/psport"
+    },
+    "yingfengtingyu/nativeaot_openorbis": {
+      "description": "Community .NET 11 NativeAOT port for PS4 homebrew using the public OpenOrbis toolchain.",
+      "found_at": "2026-12-19",
+      "pushed_at": "2026-12-19T10:19:09Z",
+      "repo": "YingFengTingYu/NativeAOT_OpenOrbis",
+      "stars": 0,
+      "url": "https://github.com/YingFengTingYu/NativeAOT_OpenOrbis"
     },
     "yoavaharonofficial/recomp-to-ps4-fpkg": {
       "description": "",
