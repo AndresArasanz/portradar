@@ -1,5 +1,13 @@
 {
   "candidates": {
+    "0xbiel/armgt": {
+      "description": "Experimental project to run Gran Turismo 7 (PS4) natively on Apple Silicon Macs through ahead-of-time recompilation and Metal graphics translation",
+      "found_at": "2026-12-20",
+      "pushed_at": "2026-12-19T21:34:01Z",
+      "repo": "0xbiel/armGT",
+      "stars": 20,
+      "url": "https://github.com/0xbiel/armGT"
+    },
     "0xdhx0/star-ocean-5-ps4-ptbr": {
       "description": "Tradução PT-BR de fã do Star Ocean: Integrity and Faithlessness (recompilação PS4RT no PC, PS4 e PS5; base europeia CUSA03219). Instalador Windows/Linux, duas versões: Nomes Traduzidos e Nomes Originais.",
       "found_at": "2026-11-14",
@@ -103,6 +111,14 @@
       "repo": "Andrewst22/xash3d-ps4-port",
       "stars": 0,
       "url": "https://github.com/Andrewst22/xash3d-ps4-port"
+    },
+    "arthurnyappy/gow3_android_daedalus_fork": {
+      "description": "Native Android port of God of War III Remastered (PS4). ",
+      "found_at": "2026-12-20",
+      "pushed_at": "2026-12-19T17:30:13Z",
+      "repo": "arthurnyappy/gow3_android_daedalus_fork",
+      "stars": 1,
+      "url": "https://github.com/arthurnyappy/gow3_android_daedalus_fork"
     },
     "astrr00/bloodbornepc": {
       "description": "Native, open-source PC port of Bloodborne (PS4, v1.09 + The Old Hunters) for Windows and Linux.",
@@ -519,6 +535,14 @@
       "repo": "EnderArrieta88/Uncharted-Port-Enhanced",
       "stars": 1,
       "url": "https://github.com/EnderArrieta88/Uncharted-Port-Enhanced"
+    },
+    "esga1124-sudo/saeko-ps4-port": {
+      "description": "Native PlayStation 4 homebrew port of SAEKO: Giantess Dating Sim reconstructed in C++17 using OpenOrbis PS4 Toolchain and SDL2.",
+      "found_at": "2026-12-20",
+      "pushed_at": "2026-12-20T06:21:55Z",
+      "repo": "esga1124-sudo/Saeko-PS4-Port",
+      "stars": 0,
+      "url": "https://github.com/esga1124-sudo/Saeko-PS4-Port"
     },
     "fate6/goldeneye-ps4": {
       "description": "GoldenEye 007 PC port for PS4 homebrew (Vulkan on RADV, native 4K on PS4 Pro). Bring your own ROM.",
