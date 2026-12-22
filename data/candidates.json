@@ -976,6 +976,14 @@
       "stars": 0,
       "url": "https://github.com/Lorentz114514/KidoRecomp"
     },
+    "lucasavelar90/stranger-of-paradise-recomp": {
+      "description": "Experimental community research project for native ARM64 Android recompilation of Stranger of Paradise (PS4). Documentation and development roadmap.",
+      "found_at": "2026-12-22",
+      "pushed_at": "2026-12-21T16:34:52Z",
+      "repo": "Lucasavelar90/stranger-of-paradise-recomp",
+      "stars": 0,
+      "url": "https://github.com/Lucasavelar90/stranger-of-paradise-recomp"
+    },
     "lupus-aries/ps4recomp-web": {
       "description": "PS4Recomp with a C/wasm64 (Emscripten) backend for the browser",
       "found_at": "2026-11-29",
@@ -1231,6 +1239,14 @@
       "repo": "petrishevgeorgii-debug/prototype-pc-slop",
       "stars": 4,
       "url": "https://github.com/petrishevgeorgii-debug/prototype-pc-slop"
+    },
+    "pondstalker/skylanders-portal-emulator": {
+      "description": "Put any Skylander into Skylanders Imaginators on a PS4 straight from your PC. Works with your real portal or no portal at all. Only works on PS4 with GoldHEN for now.",
+      "found_at": "2026-12-22",
+      "pushed_at": "2026-12-21T20:14:38Z",
+      "repo": "PondStalker/Skylanders-Portal-Emulator",
+      "stars": 1,
+      "url": "https://github.com/PondStalker/Skylanders-Portal-Emulator"
     },
     "porttaco/unofficial-stremio-ps4": {
       "description": "Unofficial Stremio port for jailbroken PlayStation 4 consoles. Native PS4 app with account sign-in, addons, streaming, and playback support.",
