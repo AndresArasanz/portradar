@@ -40,6 +40,14 @@
       "stars": 0,
       "url": "https://github.com/ACGNnsj/summon-night-6-pc"
     },
+    "aignis/orbis-ounce": {
+      "description": "Reusable PS4 (Orbis) to Switch 2 (Ounce) static-recompilation runtime, Vulkan/PM4 renderer, and toolchain",
+      "found_at": "2026-12-23",
+      "pushed_at": "2026-12-23T10:10:08Z",
+      "repo": "aignis/orbis-ounce",
+      "stars": 0,
+      "url": "https://github.com/aignis/orbis-ounce"
+    },
     "ajncsystem/shadowofthecolossus-android": {
       "description": "Port do Shadow of the Colossus (PS4) para Android ARM64 (AYN Odin 3), baseado no SotC-PC: FEXCore, shadPS4 e Turnip próprio",
       "found_at": "2026-11-25",
@@ -320,6 +328,14 @@
       "stars": 0,
       "url": "https://github.com/ClaudioGodoi/UFC-4-PS4-PORT-LINUX"
     },
+    "console-modding-arena/ps4-recomp-toolchain": {
+      "description": "Game-free toolchain and PS4 runtime layer for ReXGlue Xbox 360 recomps on jailbroken PS4. Public CI. No game files.",
+      "found_at": "2026-12-23",
+      "pushed_at": "2026-12-23T12:04:39Z",
+      "repo": "Console-Modding-Arena/PS4-Recomp-Toolchain",
+      "stars": 0,
+      "url": "https://github.com/Console-Modding-Arena/PS4-Recomp-Toolchain"
+    },
     "cooolbeenz/retrobox-ps4-field-notes": {
       "description": "RetroBox field notes from a PS4 Pro running Linux. HDMI picture recovery, audio troubleshooting, emulator compatibility and native game recompilation tests.",
       "found_at": "2026-12-16",
@@ -447,6 +463,14 @@
       "repo": "DavyBirth/kyoei-toshi",
       "stars": 0,
       "url": "https://github.com/DavyBirth/kyoei-toshi"
+    },
+    "deadlynch/tlou-remastered-pc-fx": {
+      "description": "TLOU Remastered PS4 native port (fork of ravencaio/tlou-remastered-pc) tuned for AMD FX (Piledriver) on Linux",
+      "found_at": "2026-12-23",
+      "pushed_at": "2026-12-23T00:20:10Z",
+      "repo": "deadlynch/tlou-remastered-pc-fx",
+      "stars": 0,
+      "url": "https://github.com/deadlynch/tlou-remastered-pc-fx"
     },
     "dhverso/star-ocean-5-ps4-ptbr": {
       "description": "Tradução PT-BR de fã do Star Ocean: Integrity and Faithlessness (recompilação PS4RT no PC, e PS4/PS5 versão europeia CUSA03219). Patch xdelta com instalador para Windows e Linux.",
@@ -1464,6 +1488,14 @@
       "stars": 45,
       "url": "https://github.com/saulob/odin-sphere-leifthrasir-pc"
     },
+    "sausage88/csgo-ps4": {
+      "description": "Native port CS:GO on PS4",
+      "found_at": "2026-12-23",
+      "pushed_at": "2026-12-22T18:10:06Z",
+      "repo": "sausage88/CSGO-PS4",
+      "stars": 0,
+      "url": "https://github.com/sausage88/CSGO-PS4"
+    },
     "sausage88/css-ps4": {
       "description": "Native port CSS on PS4",
       "found_at": "2026-11-02",
@@ -1479,6 +1511,14 @@
       "repo": "sausage88/OrangeBox-PS4",
       "stars": 0,
       "url": "https://github.com/sausage88/OrangeBox-PS4"
+    },
+    "sausage88/portal2-ps4": {
+      "description": "Native port Portal2 on PS4",
+      "found_at": "2026-12-23",
+      "pushed_at": "2026-12-22T17:41:00Z",
+      "repo": "sausage88/PORTAL2-PS4",
+      "stars": 0,
+      "url": "https://github.com/sausage88/PORTAL2-PS4"
     },
     "schans-arg/nhl24-pc-port": {
       "description": "Experimental PS4-to-PC port of NHL 24. Community source project; game files are not included.",
@@ -1503,6 +1543,14 @@
       "repo": "Schmullus1/project-booby",
       "stars": 1,
       "url": "https://github.com/Schmullus1/project-booby"
+    },
+    "screambl00dyg0re/eoh-pc-releases": {
+      "description": "Unofficial PC port of JoJo's Bizarre Adventure: Eyes of Heaven (PS4). Native on Windows, 60 FPS, online multiplayer with rollback netcode. No game files included.",
+      "found_at": "2026-12-23",
+      "pushed_at": "2026-12-22T13:42:02Z",
+      "repo": "screambl00dyg0re/eoh-pc-releases",
+      "stars": 3,
+      "url": "https://github.com/screambl00dyg0re/eoh-pc-releases"
     },
     "skysbed/pcps4": {
       "description": "Run PC (Windows) games on a jailbroken PS4 — Wine, ported to OrbisOS",
@@ -1656,6 +1704,14 @@
       "stars": 0,
       "url": "https://github.com/Towphy/NCAA-Football-14-Recomp-PS4"
     },
+    "uc-resurrected/ucmr": {
+      "description": "UCMR - Multiplayer restoration for the Uncharted Collection",
+      "found_at": "2026-12-23",
+      "pushed_at": "2026-12-23T10:21:53Z",
+      "repo": "UC-Resurrected/UCMR",
+      "stars": 48,
+      "url": "https://github.com/UC-Resurrected/UCMR"
+    },
     "uomar8/comfyui-ps4": {
       "description": "Native PlayStation 4 (Orbis OS) port of ComfyUI node-graph generative workflow studio using OpenOrbis, SDL2 (sceVideoOut), and Dear ImGui",
       "found_at": "2026-11-17",
@@ -1791,6 +1847,14 @@
       "repo": "YingFengTingYu/NativeAOT_OpenOrbis",
       "stars": 0,
       "url": "https://github.com/YingFengTingYu/NativeAOT_OpenOrbis"
+    },
+    "ynix-labs/recomp-ps4-ps5": {
+      "description": "",
+      "found_at": "2026-12-23",
+      "pushed_at": "2026-12-23T12:12:21Z",
+      "repo": "ynix-labs/recomp-ps4-ps5",
+      "stars": 0,
+      "url": "https://github.com/ynix-labs/recomp-ps4-ps5"
     },
     "yoavaharonofficial/recomp-to-ps4-fpkg": {
       "description": "",
