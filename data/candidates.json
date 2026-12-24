@@ -568,6 +568,30 @@
       "stars": 0,
       "url": "https://github.com/esga1124-sudo/Saeko-PS4-Port"
     },
+    "everton30/malicious-fallen-pc-port": {
+      "description": "Unofficial PC port of Malicious Fallen (PS4) for Windows. Requires your own game dump.",
+      "found_at": "2026-12-24",
+      "pushed_at": "2026-12-24T02:38:45Z",
+      "repo": "Everton30/malicious-fallen-pc-port",
+      "stars": 0,
+      "url": "https://github.com/Everton30/malicious-fallen-pc-port"
+    },
+    "everton30/nano-assault-neo-x-pc-port": {
+      "description": "Unofficial PC port of Nano Assault NEO-X (PS4) for Windows. Requires your own game dump.",
+      "found_at": "2026-12-24",
+      "pushed_at": "2026-12-24T02:17:22Z",
+      "repo": "Everton30/nano-assault-neo-x-pc-port",
+      "stars": 0,
+      "url": "https://github.com/Everton30/nano-assault-neo-x-pc-port"
+    },
+    "everton30/seven-deadly-sins-knights-of-britannia-pc-port": {
+      "description": "Unofficial PC port of The Seven Deadly Sins: Knights of Britannia (PS4) for Windows. Requires your own game dump.",
+      "found_at": "2026-12-24",
+      "pushed_at": "2026-12-24T02:16:16Z",
+      "repo": "Everton30/seven-deadly-sins-knights-of-britannia-pc-port",
+      "stars": 0,
+      "url": "https://github.com/Everton30/seven-deadly-sins-knights-of-britannia-pc-port"
+    },
     "fate6/goldeneye-ps4": {
       "description": "GoldenEye 007 PC port for PS4 homebrew (Vulkan on RADV, native 4K on PS4 Pro). Bring your own ROM.",
       "found_at": "2026-10-29",
@@ -1239,6 +1263,14 @@
       "repo": "OverkillLabs3/driveclub-recomp",
       "stars": 176,
       "url": "https://github.com/OverkillLabs3/driveclub-recomp"
+    },
+    "overkilllabs3/driveclub-recomp-nx2": {
+      "description": "DriveClub (PS4, version 1.28) running natively on the Nintendo Switch 2 as homebrew",
+      "found_at": "2026-12-24",
+      "pushed_at": "2026-12-24T04:50:06Z",
+      "repo": "OverkillLabs3/driveclub-recomp-NX2",
+      "stars": 2,
+      "url": "https://github.com/OverkillLabs3/driveclub-recomp-NX2"
     },
     "ozike17/tlou-ps4-port-pc": {
       "description": "Unofficial port of The Last of Us (PS4, CUSA00552, version 1.00) for Windows and Linux; does not include any game files.",
