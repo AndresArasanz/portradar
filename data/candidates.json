@@ -792,6 +792,14 @@
       "stars": 4,
       "url": "https://github.com/iHaiDeeZ/ConkerLR-PS4"
     },
+    "ihaideez/ff-resonance-ps4": {
+      "description": "Final Fantasy Resonance (Switch) on jailbroken PS4: native static recompilation, NVN on Vulkan/RADV. Source only, bring your own game.",
+      "found_at": "2026-12-25",
+      "pushed_at": "2026-12-24T16:49:13Z",
+      "repo": "iHaiDeeZ/FF-Resonance-PS4",
+      "stars": 4,
+      "url": "https://github.com/iHaiDeeZ/FF-Resonance-PS4"
+    },
     "ihaideez/gow-ascension-ps4": {
       "description": "God of War: Ascension static recompilation for the PS4 - abandoned because of performance (source and performance tests)",
       "found_at": "2026-12-03",
@@ -1080,6 +1088,14 @@
       "stars": 3,
       "url": "https://github.com/mariebohler80443324189/OmniEmu-Universal-Emulator-2026"
     },
+    "matheov9/openmw-port-ps4": {
+      "description": "OpenMW 0.51 for PS4 (GoldHEN): play Morrowind natively with your own copy, with mods and a launcher. | OpenMW 0.51 para PS4 (GoldHEN): jugá a Morrowind de forma nativa con tu propia copia, con mods y lanzador.",
+      "found_at": "2026-12-25",
+      "pushed_at": "2026-12-25T05:26:32Z",
+      "repo": "MatheoV9/OpenMW-port-PS4",
+      "stars": 1,
+      "url": "https://github.com/MatheoV9/OpenMW-port-PS4"
+    },
     "mohamed-moslem-allouch/god-of-war-3-remastered-pc-port-ps4-arabic-translation": {
       "description": "تعريب كامل للعبة god of war 3 ps4",
       "found_at": "2026-10-18",
@@ -1239,6 +1255,14 @@
       "repo": "NichlasEk/PsyDoom-PS4",
       "stars": 0,
       "url": "https://github.com/NichlasEk/PsyDoom-PS4"
+    },
+    "nichlasek/robduxps4": {
+      "description": "Native open-source PS4 port of Cordial (Roblox Android x86-64 runtime + /proc/self/maps ABI bridge, zero proprietary files)",
+      "found_at": "2026-12-25",
+      "pushed_at": "2026-12-25T07:49:01Z",
+      "repo": "NichlasEk/RobduxPs4",
+      "stars": 2,
+      "url": "https://github.com/NichlasEk/RobduxPs4"
     },
     "noilhuicatzin/solarus-ps4": {
       "description": "Unofficial port of the Solarus engine to jailbroken PS4 (GoldHEN) — build repo for playing Tombwater natively.",
@@ -1855,6 +1879,14 @@
       "repo": "wulu-epic/firstlight-host",
       "stars": 0,
       "url": "https://github.com/wulu-epic/firstlight-host"
+    },
+    "xxjsonderuloxx/platinumdemorecomp": {
+      "description": "Native Windows port of the Final Fantasy XV Platinum Demo (PS4). Bring your own copy, no game files included.",
+      "found_at": "2026-12-25",
+      "pushed_at": "2026-12-25T12:04:11Z",
+      "repo": "xXJSONDeruloXx/PlatinumDemoRecomp",
+      "stars": 0,
+      "url": "https://github.com/xXJSONDeruloXx/PlatinumDemoRecomp"
     },
     "yaphoa/rnc-pc": {
       "description": "Ratchet and Clank (PS4) PC recomp",
