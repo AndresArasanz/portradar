@@ -728,6 +728,14 @@
       "stars": 4,
       "url": "https://github.com/heyzerr/ShadowOfTheColossus-PC"
     },
+    "hope-goblin/gowiiinx2": {
+      "description": "God of War III Remastered (PS4) as a native Nintendo Switch 2 homebrew port. Bring your own game.",
+      "found_at": "2026-12-26",
+      "pushed_at": "2026-12-26T06:49:03Z",
+      "repo": "Hope-Goblin/GowIIINx2",
+      "stars": 0,
+      "url": "https://github.com/Hope-Goblin/GowIIINx2"
+    },
     "hyant4/knack-ii-pc-port": {
       "description": "Unofficial Knack II (Knack 2) PC port for Windows. Experimental Vulkan alpha, launcher and local co-op; requires your own PS4 game dump.",
       "found_at": "2026-10-23",
@@ -960,6 +968,14 @@
       "stars": 0,
       "url": "https://github.com/jpthebaby/GOW3-PS4-Remastered-Modding-Tool-Blender-Addon"
     },
+    "kagefortysix/gintamarecomp": {
+      "description": "Native x86-64 PS4 compatibility runtime & PC port for Gintama Rumble (CUSA08278 / CUSA08279) on Windows & Linux",
+      "found_at": "2026-12-26",
+      "pushed_at": "2026-12-26T09:23:49Z",
+      "repo": "kagefortysix/gintamarecomp",
+      "stars": 0,
+      "url": "https://github.com/kagefortysix/gintamarecomp"
+    },
     "kitaaaaaa/toarumajutsuvirtualon-recomp": {
       "description": "Recompilation project for A Certain Magical Virtual-On M.S.B.S. Ver. 55.55 (PS4)",
       "found_at": "2026-11-07",
@@ -1023,6 +1039,14 @@
       "repo": "LilBigJP/SixFret",
       "stars": 0,
       "url": "https://github.com/LilBigJP/SixFret"
+    },
+    "lolrd/tlou-nx": {
+      "description": "Unofficial native port of The Last of Us Remastered (PS4) to the Nintendo Switch by static recompilation",
+      "found_at": "2026-12-26",
+      "pushed_at": "2026-12-26T11:21:04Z",
+      "repo": "LoLrD/tlou-nx",
+      "stars": 0,
+      "url": "https://github.com/LoLrD/tlou-nx"
     },
     "lorentz114514/kidorecomp": {
       "description": "A samlple recomp for PS4 game KIDO:RIDE ON TIME,powered by google antigravity",
@@ -1095,6 +1119,14 @@
       "repo": "MatheoV9/OpenMW-port-PS4",
       "stars": 1,
       "url": "https://github.com/MatheoV9/OpenMW-port-PS4"
+    },
+    "maxpayn3/tekken7_ps4_mobile_recomp": {
+      "description": "Tekken 7 PS4 static recompilation to Android ARM64 (private)",
+      "found_at": "2026-12-26",
+      "pushed_at": "2026-12-26T03:01:07Z",
+      "repo": "maxpayn3/TEKKEN7_PS4_MOBILE_RECOMP",
+      "stars": 0,
+      "url": "https://github.com/maxpayn3/TEKKEN7_PS4_MOBILE_RECOMP"
     },
     "mohamed-moslem-allouch/god-of-war-3-remastered-pc-port-ps4-arabic-translation": {
       "description": "تعريب كامل للعبة god of war 3 ps4",
@@ -1631,6 +1663,14 @@
       "repo": "snufflyyy/OpenDream",
       "stars": 0,
       "url": "https://github.com/snufflyyy/OpenDream"
+    },
+    "softwarerat/rayman3-hd-ps4": {
+      "description": "Rayman 3 HD Recompiled — native PlayStation 4 port ",
+      "found_at": "2026-12-26",
+      "pushed_at": "2026-12-26T02:01:56Z",
+      "repo": "SoftwareRat/rayman3-hd-ps4",
+      "stars": 0,
+      "url": "https://github.com/SoftwareRat/rayman3-hd-ps4"
     },
     "solvenusloop/resp-infamous2-ios": {
       "description": "Experimental native iOS port of inFAMOUS 2 (PS3), powered by ARM64 static recompilation and Metal.",
