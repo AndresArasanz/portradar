@@ -1128,6 +1128,14 @@
       "stars": 0,
       "url": "https://github.com/maxpayn3/TEKKEN7_PS4_MOBILE_RECOMP"
     },
+    "mcm190/luminesrecomp": {
+      "description": "Native PC port of Lumines Remastered (PS4) for Windows and Linux. Bring your own dump.",
+      "found_at": "2026-12-27",
+      "pushed_at": "2026-12-27T08:26:59Z",
+      "repo": "Mcm190/LuminesRecomp",
+      "stars": 0,
+      "url": "https://github.com/Mcm190/LuminesRecomp"
+    },
     "mohamed-moslem-allouch/god-of-war-3-remastered-pc-port-ps4-arabic-translation": {
       "description": "تعريب كامل للعبة god of war 3 ps4",
       "found_at": "2026-10-18",
@@ -1343,6 +1351,14 @@
       "repo": "ParquePatricense/skate3-recomp-mods",
       "stars": 0,
       "url": "https://github.com/ParquePatricense/skate3-recomp-mods"
+    },
+    "pepe424/bulanci-ps4": {
+      "description": "Native PS4 port of Bulánci (2001) by static recompilation",
+      "found_at": "2026-12-27",
+      "pushed_at": "2026-12-26T11:58:06Z",
+      "repo": "Pepe424/bulanci-ps4",
+      "stars": 0,
+      "url": "https://github.com/Pepe424/bulanci-ps4"
     },
     "petrishevgeorgii-debug/prototype-pc-slop": {
       "description": "Native PC port of PROTOTYPE (PS4 PROTOTYPE BIOHAZARD BUNDLE): FSR 3.1/4, 60 FPS, higher resolutions, in-game menu. No game files included.",
@@ -1727,6 +1743,14 @@
       "repo": "tabnul/the-last-guardian-definitive",
       "stars": 12,
       "url": "https://github.com/tabnul/the-last-guardian-definitive"
+    },
+    "thcolin/tlou-nx": {
+      "description": "🍄 The Last of Us Remastered (PS4) on the Nintendo Switch, by static recompilation: a feasibility study. Bring your own copy.",
+      "found_at": "2026-12-27",
+      "pushed_at": "2026-12-26T23:31:37Z",
+      "repo": "thcolin/tlou-nx",
+      "stars": 0,
+      "url": "https://github.com/thcolin/tlou-nx"
     },
     "the-drk/totk-ps4-lab": {
       "description": "Asset-free engineering lab for assessing a native TOTK PS4 port using ps4-kit. Not a playable port; no game files.",
