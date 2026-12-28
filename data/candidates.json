@@ -152,6 +152,14 @@
       "stars": 0,
       "url": "https://github.com/azaihiryu/sumeragi_recomp"
     },
+    "bankai-0/oppw3-pc": {
+      "description": "Unofficial Windows PC port of One Piece: Pirate Warriors 3 (PS4, CUSA01742) with Vulkan graphics and a simple launcher. Early and buggy. Requires your own game dump. No game files included.",
+      "found_at": "2026-12-28",
+      "pushed_at": "2026-12-28T00:55:59Z",
+      "repo": "Bankai-0/oppw3-pc",
+      "stars": 0,
+      "url": "https://github.com/Bankai-0/oppw3-pc"
+    },
     "bar-shemtov/personadancingrecomp": {
       "description": "Native Apple Silicon static recompilation tools for Persona 3: Dancing in Moonlight. Requires your own decrypted PS4 game files.",
       "found_at": "2026-12-19",
@@ -455,6 +463,14 @@
       "repo": "DateMasanaga/Driveclub-Port-AppleSilicon-zh-CN",
       "stars": 0,
       "url": "https://github.com/DateMasanaga/Driveclub-Port-AppleSilicon-zh-CN"
+    },
+    "davidwstt/tlou-recomp": {
+      "description": "Instalador web do The Last of Us Remastered (PS4) para Nintendo Switch: use a sua propria copia do jogo",
+      "found_at": "2026-12-28",
+      "pushed_at": "2026-12-27T17:56:21Z",
+      "repo": "davidwstt/tlou-recomp",
+      "stars": 4,
+      "url": "https://github.com/davidwstt/tlou-recomp"
     },
     "davybirth/kyoei-toshi": {
       "description": "Kyoei Toshi preservation, English/pt-BR fan translation and experimental PC port. Requires your own PS4 disc dump; no game files included.",
@@ -1007,6 +1023,14 @@
       "repo": "KSOFCCS/FunkinNative",
       "stars": 1,
       "url": "https://github.com/KSOFCCS/FunkinNative"
+    },
+    "kumo1028/unicornoverlord-globalvibration": {
+      "description": "Global vibration mod for Unicorn Overlord (PC recomp v1.8.0): combat hit rumble + menu feedback. Replaces vwport runtime.",
+      "found_at": "2026-12-28",
+      "pushed_at": "2026-12-27T15:04:19Z",
+      "repo": "kumo1028/UnicornOverlord-GlobalVibration",
+      "stars": 1,
+      "url": "https://github.com/kumo1028/UnicornOverlord-GlobalVibration"
     },
     "lagazyt/lz-launcher": {
       "description": "Biblioteca e launcher para jogos recompilados (ports de PS4, PS3 e Xbox) e jogos de PC, com capas automáticas, tempo de jogo e atualização automática - criado por Lagaz",
