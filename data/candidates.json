@@ -1528,6 +1528,14 @@
       "stars": 0,
       "url": "https://github.com/rcostanza/resogun-recomp"
     },
+    "rdr2-ps5/red-dead-redemption-2-ps5-port": {
+      "description": "Red-Dead-Redemption-2-PS5-Port v1.1.3 unofficial PS5 upgrade kit in C11 for PS4 v1.32 adding 60 FPS Performance mode, full native 4K Quality mode, 39 PC graphics sliders, and DualSense triggers.",
+      "found_at": "2026-12-29",
+      "pushed_at": "2026-12-29T08:22:39Z",
+      "repo": "rdr2-ps5/Red-Dead-Redemption-2-PS5-Port",
+      "stars": 1,
+      "url": "https://github.com/rdr2-ps5/Red-Dead-Redemption-2-PS5-Port"
+    },
     "rhobiusvoid/noisyfairy-gbocf-ps4rt-windows": {
       "description": "NoisyFairy is a port of Code Fairy for PC. Based on PS4RT.",
       "found_at": "2026-11-14",
@@ -1848,6 +1856,14 @@
       "stars": 0,
       "url": "https://github.com/Towphy/NCAA-Football-14-Recomp-PS4"
     },
+    "uc-reloaded/ucmr": {
+      "description": "UCMR - Multiplayer restoration for the Uncharted Collection",
+      "found_at": "2026-12-29",
+      "pushed_at": "2026-12-29T02:55:55Z",
+      "repo": "UC-Reloaded/UCMR",
+      "stars": 57,
+      "url": "https://github.com/UC-Reloaded/UCMR"
+    },
     "uc-resurrected/ucmr": {
       "description": "UCMR - Multiplayer restoration for the Uncharted Collection",
       "found_at": "2026-12-23",
@@ -1903,6 +1919,14 @@
       "repo": "vascon-es/lego-dimensions-pc",
       "stars": 6,
       "url": "https://github.com/vascon-es/lego-dimensions-pc"
+    },
+    "venvvs/iris-launcher": {
+      "description": "A launcher for a recomp of the PS4 version of Beyond Good and Evil 20th Anniversary Edition.",
+      "found_at": "2026-12-29",
+      "pushed_at": "2026-12-29T12:33:41Z",
+      "repo": "Venvvs/Iris-Launcher",
+      "stars": 0,
+      "url": "https://github.com/Venvvs/Iris-Launcher"
     },
     "victorgbd/mlb_pc": {
       "description": "Unofficial native Windows port of MLB The Show 24 (PS4): runs the original game code on PC with a Vulkan renderer, a launcher and controller/keyboard support. Bring your own legally obtained copy; no game files included. Not affiliated with Sony or MLB.",
