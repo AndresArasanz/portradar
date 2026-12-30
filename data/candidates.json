@@ -40,6 +40,14 @@
       "stars": 0,
       "url": "https://github.com/ACGNnsj/summon-night-6-pc"
     },
+    "adri22235/menyoosp-ps4": {
+      "description": "Full native PS4 GoldHEN PRX port of MAFINS/MenyooSP for GTA V CUSA00411 (v1.57)",
+      "found_at": "2026-12-30",
+      "pushed_at": "2026-12-29T22:57:33Z",
+      "repo": "adri22235/MenyooSP-PS4",
+      "stars": 1,
+      "url": "https://github.com/adri22235/MenyooSP-PS4"
+    },
     "aignis/orbis-ounce": {
       "description": "Reusable PS4 (Orbis) to Switch 2 (Ounce) static-recompilation runtime, Vulkan/PM4 renderer, and toolchain",
       "found_at": "2026-12-23",
@@ -472,6 +480,14 @@
       "stars": 4,
       "url": "https://github.com/davidwstt/tlou-recomp"
     },
+    "davidwstt/uncharted-recomp": {
+      "description": "Uncharted: Drake's Fortune (PS4) on the Nintendo Switch — web installer. Bring your own copy.",
+      "found_at": "2026-12-30",
+      "pushed_at": "2026-12-30T02:37:26Z",
+      "repo": "davidwstt/Uncharted-recomp",
+      "stars": 1,
+      "url": "https://github.com/davidwstt/Uncharted-recomp"
+    },
     "davybirth/kyoei-toshi": {
       "description": "Kyoei Toshi preservation, English/pt-BR fan translation and experimental PC port. Requires your own PS4 disc dump; no game files included.",
       "found_at": "2026-11-10",
@@ -855,6 +871,14 @@
       "repo": "iHaiDeeZ/SSBU",
       "stars": 15,
       "url": "https://github.com/iHaiDeeZ/SSBU"
+    },
+    "ihaideez/super-mario-odyssey-ps4": {
+      "description": "Super Mario Odyssey (Switch) on jailbroken PS4: native static recompilation, NVN on Vulkan/RADV. Source only, bring your own game.",
+      "found_at": "2026-12-30",
+      "pushed_at": "2026-12-29T22:23:07Z",
+      "repo": "iHaiDeeZ/Super-Mario-Odyssey-PS4",
+      "stars": 16,
+      "url": "https://github.com/iHaiDeeZ/Super-Mario-Odyssey-PS4"
     },
     "ihaideez/totk-ps4": {
       "description": "The Legend of Zelda: Tears of the Kingdom on a jailbroken PS4: static recompilation, NVN replayed on Vulkan/RADV. Source only: bring your own game.",
@@ -1344,6 +1368,14 @@
       "stars": 40,
       "url": "https://github.com/OGVenomstone65528/resp-infamous2-ios"
     },
+    "optitronoffical/menyoomp-ps4": {
+      "description": "Full native PS4 GoldHEN PRX port of MAFINS/MenyooSP Ported to Multiplayer for GTA V CUSA00411 (v1.57)",
+      "found_at": "2026-12-30",
+      "pushed_at": "2026-12-29T21:06:20Z",
+      "repo": "OptiTronOffical/MenyooMP-PS4",
+      "stars": 0,
+      "url": "https://github.com/OptiTronOffical/MenyooMP-PS4"
+    },
     "overkilllabs3/driveclub-recomp": {
       "description": "DriveClub (PS4, version 1.28) running natively on Windows",
       "found_at": "2026-10-18",
@@ -1400,6 +1432,14 @@
       "stars": 1,
       "url": "https://github.com/PondStalker/Skylanders-Portal-Emulator"
     },
+    "portlibrary/tlou-ios": {
+      "description": "Work in progress: The Last of Us Remastered (PS4) for iPhone and iPad, by PortLibrary.com. Native ARM64 and Metal, translated on the device from your own copy. No game files, no IPA.",
+      "found_at": "2026-12-30",
+      "pushed_at": "2026-12-30T03:11:10Z",
+      "repo": "PortLibrary/TLOU-iOS",
+      "stars": 1,
+      "url": "https://github.com/PortLibrary/TLOU-iOS"
+    },
     "porttaco/unofficial-stremio-ps4": {
       "description": "Unofficial Stremio port for jailbroken PlayStation 4 consoles. Native PS4 app with account sign-in, addons, streaming, and playback support.",
       "found_at": "2026-10-18",
@@ -1431,6 +1471,14 @@
       "repo": "Ps4-Ports/PS4-Ports",
       "stars": 0,
       "url": "https://github.com/Ps4-Ports/PS4-Ports"
+    },
+    "ps4-recomps/scholarrecomp": {
+      "description": "A native port of Dark Souls II: Scholar of the First Sin (PS4 CUSA01589 v1.02)",
+      "found_at": "2026-12-30",
+      "pushed_at": "2026-12-30T12:35:31Z",
+      "repo": "ps4-recomps/ScholarRecomp",
+      "stars": 0,
+      "url": "https://github.com/ps4-recomps/ScholarRecomp"
     },
     "purplegitty/littlebigplanet-3-recompiled": {
       "description": "Native Windows port of LittleBigPlanet 3 (PS4), built with AI assistance. Runs the game’s own code from your legally owned dump through reimplemented PS4 system libraries and shadPS4’s GPU emulation. No game files included.",
@@ -2039,6 +2087,14 @@
       "repo": "YoavAharonOfficial/Recomp-to-PS4-FPKG",
       "stars": 0,
       "url": "https://github.com/YoavAharonOfficial/Recomp-to-PS4-FPKG"
+    },
+    "yottaimoto/mad-max-nx": {
+      "description": "Mad Max (PS4, CUSA00054) native Nintendo Switch port (static recompilation + deko3d)",
+      "found_at": "2026-12-30",
+      "pushed_at": "2026-12-30T00:07:31Z",
+      "repo": "YottaImoto/MAD-MAX-NX",
+      "stars": 4,
+      "url": "https://github.com/YottaImoto/MAD-MAX-NX"
     },
     "zippingrocks/minecraft-lcerecomp---ps4-edition-1.95": {
       "description": "Static recompilation of the final retail Minecraft: Legacy Console Edition release for modern platforms.",
