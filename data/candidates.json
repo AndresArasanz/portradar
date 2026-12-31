@@ -1792,6 +1792,30 @@
       "stars": 1,
       "url": "https://github.com/sr00t3d/true-love-port"
     },
+    "sulphurs16/ifl-port": {
+      "description": "An unofficial native PC port of inFAMOUS First Light (PS4) for Windows. You need your own copy of the game.",
+      "found_at": "2026-12-31",
+      "pushed_at": "2026-12-31T09:47:36Z",
+      "repo": "SulphurS16/IFL-Port",
+      "stars": 2,
+      "url": "https://github.com/SulphurS16/IFL-Port"
+    },
+    "sulphurs16/iss-port": {
+      "description": "An unofficial native PC port of inFAMOUS Second Son (PS4) for Windows. You need your own copy of the game.",
+      "found_at": "2026-12-31",
+      "pushed_at": "2026-12-31T09:44:50Z",
+      "repo": "SulphurS16/ISS-Port",
+      "stars": 5,
+      "url": "https://github.com/SulphurS16/ISS-Port"
+    },
+    "sulphurs16/sotc-port": {
+      "description": "An unofficial native PC port of Shadow of the Colossus (PS4, 2018) for Windows. You need your own copy of the game.",
+      "found_at": "2026-12-31",
+      "pushed_at": "2026-12-31T09:33:50Z",
+      "repo": "SulphurS16/SOTC-Port",
+      "stars": 101,
+      "url": "https://github.com/SulphurS16/SOTC-Port"
+    },
     "sumadeumas/pso-plus-recomp": {
       "description": "Phantasy Star Online Episode I & II Plus (PSO) for PS4 and PC: a native port by static recompilation of the GameCube game. PS4 homebrew (GoldHEN) and Windows.",
       "found_at": "2026-11-28",
@@ -1952,6 +1976,14 @@
       "stars": 0,
       "url": "https://github.com/V00zi/reFAMOUS"
     },
+    "vadimvf2312/watch-dogs-2-nx": {
+      "description": "Watch Dogs 2 (PS4) static recompilation for Nintendo Switch. Research prototype, not playable. No game files.",
+      "found_at": "2026-12-31",
+      "pushed_at": "2026-12-30T19:14:30Z",
+      "repo": "VadimVF2312/watch-dogs-2-nx",
+      "stars": 2,
+      "url": "https://github.com/VadimVF2312/watch-dogs-2-nx"
+    },
     "vantageex/infamous-first-light-pc": {
       "description": "Unofficial native PC port of inFAMOUS First Light (PS4). Bring your own game dump - no game files included.",
       "found_at": "2026-10-21",
@@ -2095,6 +2127,14 @@
       "repo": "YottaImoto/MAD-MAX-NX",
       "stars": 4,
       "url": "https://github.com/YottaImoto/MAD-MAX-NX"
+    },
+    "zahmadz/reform": {
+      "description": "REform: unofficial native PC port of Deformers (PS4, Ready at Dawn) for Windows, with a launcher, FSR, split screen and online play with friends. Bring your own game, no game files included.",
+      "found_at": "2026-12-31",
+      "pushed_at": "2026-12-31T12:53:03Z",
+      "repo": "zAhmaDz/REform",
+      "stars": 0,
+      "url": "https://github.com/zAhmaDz/REform"
     },
     "zippingrocks/minecraft-lcerecomp---ps4-edition-1.95": {
       "description": "Static recompilation of the final retail Minecraft: Legacy Console Edition release for modern platforms.",
