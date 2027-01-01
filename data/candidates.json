@@ -1088,6 +1088,14 @@
       "stars": 0,
       "url": "https://github.com/LilBigJP/SixFret"
     },
+    "livefilesinfo-sys/new-blitz-ps4": {
+      "description": "New Blitz running natively on a jailbroken PS4. Unofficial port, built from your own ROM. No game files included.",
+      "found_at": "2027-01-01",
+      "pushed_at": "2027-01-01T09:48:51Z",
+      "repo": "livefilesinfo-sys/new-blitz-ps4",
+      "stars": 0,
+      "url": "https://github.com/livefilesinfo-sys/new-blitz-ps4"
+    },
     "lolrd/tlou-nx": {
       "description": "Unofficial native port of The Last of Us Remastered (PS4) to the Nintendo Switch by static recompilation",
       "found_at": "2026-12-26",
@@ -1103,6 +1111,14 @@
       "repo": "Lorentz114514/KidoRecomp",
       "stars": 0,
       "url": "https://github.com/Lorentz114514/KidoRecomp"
+    },
+    "lucaiftode359-lgtm/tutorial-recomp-": {
+      "description": "a Minecraft PS4 Legacy edition PC rust rewrite ",
+      "found_at": "2027-01-01",
+      "pushed_at": "2027-01-01T11:51:09Z",
+      "repo": "lucaiftode359-lgtm/Tutorial-Recomp-",
+      "stars": 1,
+      "url": "https://github.com/lucaiftode359-lgtm/Tutorial-Recomp-"
     },
     "lucasavelar90/stranger-of-paradise-recomp": {
       "description": "Experimental community research project for native ARM64 Android recompilation of Stranger of Paradise (PS4). Documentation and development roadmap.",
@@ -1176,6 +1192,14 @@
       "stars": 0,
       "url": "https://github.com/maxpayn3/TEKKEN7_PS4_MOBILE_RECOMP"
     },
+    "mcm190/killzonerecomp": {
+      "description": "Killzone Shadow Fall (PS4) running natively on Linux. Based on OWL and Lesca's port. Requires your own dump. Contains no game code or data.",
+      "found_at": "2027-01-01",
+      "pushed_at": "2027-01-01T08:55:43Z",
+      "repo": "Mcm190/KillZoneRecomp",
+      "stars": 0,
+      "url": "https://github.com/Mcm190/KillZoneRecomp"
+    },
     "mcm190/luminesrecomp": {
       "description": "Native PC port of Lumines Remastered (PS4) for Windows and Linux. Bring your own dump.",
       "found_at": "2026-12-27",
@@ -1191,6 +1215,14 @@
       "repo": "Mohamed-Moslem-Allouch/God-of-War-3-Remastered-Pc-Port-PS4-Arabic-Translation",
       "stars": 7,
       "url": "https://github.com/Mohamed-Moslem-Allouch/God-of-War-3-Remastered-Pc-Port-PS4-Arabic-Translation"
+    },
+    "mohamed-moslem-allouch/uncharted-the-nathan-drake-collection-arabic-mod": {
+      "description": "Complete Native Arabic Localization Mod for UNCHARTED: The Nathan Drake Collection (PC Port & PS4 / shadPS4 — UC1, UC2, UC3) | تعريب ثلاثية أنشارتد الكاملة للكمبيوتر و PS4",
+      "found_at": "2027-01-01",
+      "pushed_at": "2026-12-31T14:43:22Z",
+      "repo": "Mohamed-Moslem-Allouch/Uncharted-The-Nathan-Drake-Collection-Arabic-Mod",
+      "stars": 1,
+      "url": "https://github.com/Mohamed-Moslem-Allouch/Uncharted-The-Nathan-Drake-Collection-Arabic-Mod"
     },
     "mohinshaikh5689/god-of-war-3-ios": {
       "description": "God of War III (PS4) native iOS port for iPhone – FEXCore JIT + shadPS4 on MoltenVK, sideload, no jailbreak",
@@ -1472,6 +1504,14 @@
       "stars": 0,
       "url": "https://github.com/Ps4-Ports/PS4-Ports"
     },
+    "ps4-recomps/orbis-common": {
+      "description": "Shared cross-platform infrastructure (PAL, VFS/DCX/BND4/PARAM64, fPKG, Virtual Online crypto, build/hygiene tooling) for ps4-recomps",
+      "found_at": "2027-01-01",
+      "pushed_at": "2027-01-01T12:54:14Z",
+      "repo": "ps4-recomps/orbis-common",
+      "stars": 0,
+      "url": "https://github.com/ps4-recomps/orbis-common"
+    },
     "ps4-recomps/scholarrecomp": {
       "description": "A native port of Dark Souls II: Scholar of the First Sin (PS4 CUSA01589 v1.02)",
       "found_at": "2026-12-30",
@@ -1735,6 +1775,14 @@
       "repo": "screambl00dyg0re/eoh-pc-releases",
       "stars": 3,
       "url": "https://github.com/screambl00dyg0re/eoh-pc-releases"
+    },
+    "seecto/theorder1886newpcport": {
+      "description": "Unofficial Windows PC port of The Order: 1886 (PS4) on Vulkan: ray-traced ambient occlusion, DLSS and frame generation, shader preparation before you play, custom launcher. Bring your own game files.",
+      "found_at": "2027-01-01",
+      "pushed_at": "2026-12-31T15:29:19Z",
+      "repo": "seecto/TheOrder1886NewPCPort",
+      "stars": 12,
+      "url": "https://github.com/seecto/TheOrder1886NewPCPort"
     },
     "skysbed/pcps4": {
       "description": "Run PC (Windows) games on a jailbroken PS4 — Wine, ported to OrbisOS",
@@ -2135,6 +2183,14 @@
       "repo": "zAhmaDz/REform",
       "stars": 0,
       "url": "https://github.com/zAhmaDz/REform"
+    },
+    "zazimavenom/nsd3recomp-akuma": {
+      "description": "Diablo III: Eternal Collection, running natively on Windows, at its last update (2.7.7). It is rebuilt from the game's decompiled source code (NSDiablo3Decomp), and you play it from your own PS4 or Switch copy. Higher resolutions and frame rates ect",
+      "found_at": "2027-01-01",
+      "pushed_at": "2027-01-01T13:05:50Z",
+      "repo": "ZazimaVenom/NSD3Recomp-Akuma",
+      "stars": 1,
+      "url": "https://github.com/ZazimaVenom/NSD3Recomp-Akuma"
     },
     "zippingrocks/minecraft-lcerecomp---ps4-edition-1.95": {
       "description": "Static recompilation of the final retail Minecraft: Legacy Console Edition release for modern platforms.",
