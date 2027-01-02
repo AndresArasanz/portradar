@@ -152,6 +152,14 @@
       "stars": 1,
       "url": "https://github.com/Audrey-cn/srwog-md-android"
     },
+    "avalon-biskup/strider-recomp": {
+      "description": "Play the PS4 version of Strider (2014) on your Mac, in up to 4K and 120 FPS. Bring your own copy of the game",
+      "found_at": "2027-01-02",
+      "pushed_at": "2027-01-01T19:01:18Z",
+      "repo": "avalon-biskup/strider-recomp",
+      "stars": 0,
+      "url": "https://github.com/avalon-biskup/strider-recomp"
+    },
     "azaihiryu/sumeragi_recomp": {
       "description": "A Recomp Port for Sengoku Basara 4 Sumeragi for PC, ported from PS4 Version",
       "found_at": "2026-10-18",
@@ -159,6 +167,14 @@
       "repo": "azaihiryu/sumeragi_recomp",
       "stars": 0,
       "url": "https://github.com/azaihiryu/sumeragi_recomp"
+    },
+    "bababuy1992-cmyk/ufc3-recomp-fork": {
+      "description": "Private performance fork of the UFC 3 PS4 recompiler",
+      "found_at": "2027-01-02",
+      "pushed_at": "2027-01-02T11:08:09Z",
+      "repo": "bababuy1992-cmyk/UFC3-recomp-fork",
+      "stars": 0,
+      "url": "https://github.com/bababuy1992-cmyk/UFC3-recomp-fork"
     },
     "bankai-0/oppw3-pc": {
       "description": "Unofficial Windows PC port of One Piece: Pirate Warriors 3 (PS4, CUSA01742) with Vulkan graphics and a simple launcher. Early and buggy. Requires your own game dump. No game files included.",
@@ -287,6 +303,14 @@
       "repo": "CaduGimenes/SanctuaryPort",
       "stars": 11,
       "url": "https://github.com/CaduGimenes/SanctuaryPort"
+    },
+    "callmebrado/knockout-city-ps4-recomp": {
+      "description": "The PC version of Knockout City as its own PS4 app, for the Pirate Radio servers. No game files included.",
+      "found_at": "2027-01-02",
+      "pushed_at": "2027-01-02T04:28:17Z",
+      "repo": "CallMeBrado/Knockout-City-PS4-Recomp",
+      "stars": 0,
+      "url": "https://github.com/CallMeBrado/Knockout-City-PS4-Recomp"
     },
     "captaintuckerrvb/ps4-native-ports-recomps-emulators-apps-directory": {
       "description": "A directory to keep track of all the ports to the jailbroken PS4 scene",
@@ -848,6 +872,22 @@
       "stars": 0,
       "url": "https://github.com/iHaiDeeZ/GoW-Ascension-PS4"
     },
+    "ihaideez/mgs4-ps4": {
+      "description": "Metal Gear Solid 4 (Switch) on jailbroken PS4: native static recompilation, NVN on Vulkan/RADV. Source only, bring your own game.",
+      "found_at": "2027-01-02",
+      "pushed_at": "2027-01-02T10:42:26Z",
+      "repo": "iHaiDeeZ/MGS4-PS4",
+      "stars": 1,
+      "url": "https://github.com/iHaiDeeZ/MGS4-PS4"
+    },
+    "ihaideez/nx2jaguar": {
+      "description": "Turns a Switch program you own into a native PS4 app: static recompilation toolkit, NVN on Vulkan/RADV. Source only, bring your own game.",
+      "found_at": "2027-01-02",
+      "pushed_at": "2027-01-02T09:57:16Z",
+      "repo": "iHaiDeeZ/NX2Jaguar",
+      "stars": 11,
+      "url": "https://github.com/iHaiDeeZ/NX2Jaguar"
+    },
     "ihaideez/smw": {
       "description": "SMW: Super Mario Bros. Wonder Recomp on jailbroken PS4 (GoldHEN). Native static recomp, RADV Vulkan, FSR 1, L3+R3 quick menu, 4 players. Bring your own dump.",
       "found_at": "2026-10-18",
@@ -1247,6 +1287,14 @@
       "repo": "momochan32/ctr-on-mac",
       "stars": 0,
       "url": "https://github.com/momochan32/ctr-on-mac"
+    },
+    "momoha29294324/god-of-war-3-macos-metal": {
+      "description": "God of War III Remastered (GOW3, PS4 CUSA01623) running natively on Mac: Apple Silicon port with Metal 4, MetalFX and 120 fps frame generation. No Rosetta, no Vulkan. Bring your own game files.",
+      "found_at": "2027-01-02",
+      "pushed_at": "2027-01-01T16:50:20Z",
+      "repo": "momoha29294324/god-of-war-3-macos-metal",
+      "stars": 0,
+      "url": "https://github.com/momoha29294324/god-of-war-3-macos-metal"
     },
     "mpolizel/cgps4recomp": {
       "description": "Concrete Genie PS4 Recomp",
@@ -2071,6 +2119,14 @@
       "repo": "VladZ97/fifa16_mac_port",
       "stars": 0,
       "url": "https://github.com/VladZ97/fifa16_mac_port"
+    },
+    "volpszz/return-to-arkham-recomp": {
+      "description": "Port/recompilacao nativa Windows x64 de Batman: Return to Arkham (Arkham City PS4)",
+      "found_at": "2027-01-02",
+      "pushed_at": "2027-01-02T06:42:26Z",
+      "repo": "volpszz/return-to-arkham-recomp",
+      "stars": 0,
+      "url": "https://github.com/volpszz/return-to-arkham-recomp"
     },
     "vorlain/psrecomp-autotoolkits": {
       "description": "Automated PS2, PSP, and PS3 static recompilation toolkits with clean-room C++20 runtimes, RSX/GS render audits, audio, & DualSense/DualShock/XInput/KBM support (PS4 coming soon)",
